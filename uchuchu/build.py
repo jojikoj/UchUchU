@@ -112,6 +112,8 @@ def google_noindex_path(path: str) -> bool:
     path は言語ルートからの相対（"news/2/"・"articles/news-2026-11-27/"・トップは ""）。
     """
     p = path.strip("/")
+    if getattr(config, "GOOGLE_NOINDEX_ALL", False):
+        return True
     if not p:
         return False
     if (p + "/").startswith(config.GOOGLE_NOINDEX_PREFIXES):

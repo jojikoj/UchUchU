@@ -156,6 +156,12 @@
     </header>
 
     <main>
+      {%- if lang == 'ja' %}
+      <p class="moved-note" style="margin:0 0 16px;padding:12px 16px;background:#eef3ff;border-radius:8px;font-size:14px;line-height:1.7">
+        ロケットの打ち上げ予定（日本時間）・打ち上げの見学・宇宙関連の入札と公募は、新しいサイト
+        <a href="https://uchu.monster/" rel="nofollow">UCHU（uchu.monster）</a>で毎日更新しています。
+      </p>
+      {%- endif %}
       {% block content %}{% endblock %}
     </main>
 

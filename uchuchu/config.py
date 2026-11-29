@@ -203,6 +203,12 @@ PROCUREMENT_LIMIT = 150
 # sitemap-bing.xml に従来どおりの一覧を出し、IndexNow もそちらを送る。
 # 戻すときはこのタプルを空にする。
 GOOGLE_NOINDEX_PREFIXES = ("p/", "papers/", "news/", "topics/", "search/")
+# 2026-11-29 新サイト UCHU（https://uchu.monster）の公開に合わせ、このサイトは全ページを
+# Google にだけ見せない（小嶋さん「新ドメインの方が早い」→作り直し）。Bing と ChatGPT 経由の
+# 読者のために、サイトは閉じず Bing 向けには今までどおり出す。リダイレクトはしない
+# （中身の薄い旧サイトの評価を新サイトに持ち込まないため）。戻すときは False に。
+GOOGLE_NOINDEX_ALL = True
+NEW_SITE_URL = "https://uchu.monster/"
 # 毎日の「○○は製造業に何を意味するか」記事（slug が news-YYYY-MM-DD）。
 # 115本中105本が同じ型で、題材が宇宙の仕事と関係ない日もあった。
 GOOGLE_NOINDEX_ARTICLE_SLUG_PREFIX = "news-"
