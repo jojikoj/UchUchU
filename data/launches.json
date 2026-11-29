@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:34:05.242742+00:00",
+  "generated_at": "2026-11-29T01:15:52.155418+00:00",
   "count": 200,
   "items": [
     {
@@ -29,7 +29,7 @@
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
       "name": "Falcon 9 Block 5 | USSF-380",
-      "net": "2026-11-29T04:39:03Z",
+      "net": "2026-11-29T08:26:35Z",
       "window_end": "2026-11-29T08:39:00Z",
       "net_precision": "Second",
       "status": "Go",
@@ -53,9 +53,9 @@
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
       "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-      "net": "2026-11-29T15:47:00Z",
-      "window_end": "2026-11-29T15:47:00Z",
-      "net_precision": "Minute",
+      "net": "2026-11-29T15:47:23Z",
+      "window_end": "2026-11-29T15:47:23Z",
+      "net_precision": "Second",
       "status": "Go",
       "status_name": "Go for Launch",
       "provider": "SpaceX",
@@ -3829,6 +3829,30 @@
       "upcoming": true
     },
     {
+      "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
+      "name": "Vulcan | USSF-95",
+      "net": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "net_precision": "Quarter 2",
+      "status": "TBD",
+      "status_name": "To Be Determined",
+      "provider": "United Launch Alliance",
+      "provider_country": "USA",
+      "provider_url": "https://www.ulalaunch.com/",
+      "rocket": "Vulcan",
+      "pad": "Space Launch Complex 41",
+      "pad_lat": "28.58341025",
+      "pad_lon": "-80.58303644",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "country": "USA",
+      "mission": "USSF-95",
+      "mission_type": "Government/Top Secret",
+      "mission_description": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_image_20240107162928.jpeg",
+      "webcast": null,
+      "upcoming": true
+    },
+    {
       "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
       "name": "Epsilon S | Demo Flight",
       "net": "2027-12-31T00:00:00Z",
@@ -4714,30 +4738,6 @@
       "mission_description": "0.5 meter resolution Earth observation satellite for the city of Guangzhou government and Guangzhou University with multi-spectral imaging capability. Prototype of a proposed 25 satellites constellation.",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ceres-1s_image_20230905114324.jpeg",
       "webcast": "https://www.youtube.com/watch?v=KvRfNtJocuo",
-      "upcoming": false
-    },
-    {
-      "id": "3b430f81-0ff1-4d85-8a1a-cef0de326198",
-      "name": "Falcon 9 Block 5 | Bandwagon 5 (Dedicated Mid-Inclination Rideshare)",
-      "net": "2026-10-20T11:04:00Z",
-      "window_end": "2026-10-20T11:30:00Z",
-      "net_precision": "Second",
-      "status": "Success",
-      "status_name": "Launch Successful",
-      "provider": "SpaceX",
-      "provider_country": "USA",
-      "provider_url": "https://www.spacex.com/",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 40",
-      "pad_lat": "28.56194122",
-      "pad_lon": "-80.57735736",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "country": "USA",
-      "mission": "Bandwagon 5 (Dedicated Mid-Inclination Rideshare)",
-      "mission_type": "Dedicated Rideshare",
-      "mission_description": "Dedicated rideshare flight to a mid-inclination orbit with dozens of small microsatellites and nanosatellites for commercial and government customers. This launch also carries the second demonstration mission for SpaceX’s Project Starfall, which aims to mass-produce reentry capsules designed to autonomously transport valuable customer experiments and other payloads safely back from space to Earth,…",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20251102082912.jpg",
-      "webcast": "https://www.youtube.com/watch?v=UJmcwHwxip0",
       "upcoming": false
     }
   ]
