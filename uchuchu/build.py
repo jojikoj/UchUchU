@@ -1064,7 +1064,10 @@ class Builder:
         out_dir = self._lang_root(lang)
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(html, encoding="utf-8")
-        self.paths_by_lang[lang].append("")
+        # 全ページを Google に見せない設定のときは、トップも Google 向け sitemap.xml に載せない
+        # （noindex のページを sitemap に載せると矛盾したシグナルになる。2026-11-29）
+        if not getattr(config, "GOOGLE_NOINDEX_ALL", False):
+            self.paths_by_lang[lang].append("")
         self.bing_paths_by_lang[lang].append("")
 
     def _today_board(self, lang: str, launches: list[dict],
