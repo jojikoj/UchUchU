@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T21:40:37.788439+00:00",
-  "count": 6973,
+  "generated_at": "2026-12-06T09:37:38.283803+00:00",
+  "count": 6979,
   "sources": {
     "jaxa": 20,
     "naoj": 17,
@@ -8,9 +8,9 @@
     "spacemedia": 20,
     "sorabatake": 10,
     "astroarts": 0,
-    "wired_jp": 4,
-    "gizmodo_jp": 3,
-    "karapaia": 1,
+    "wired_jp": 3,
+    "gizmodo_jp": 0,
+    "karapaia": 0,
     "nasa": 10,
     "esa": 0,
     "esa_science": 0,
@@ -28,6 +28,71 @@
     "spaceflightnews": 300
   },
   "items": [
+    {
+      "title": "輝く円盤と暗い円盤の違いは？ ハッブル宇宙望遠鏡が観測したオリオン大星雲の原始惑星系円盤",
+      "url": "https://sorae.info/astronomy/20261206-protoplanetary-discs-hubble.html",
+      "summary": "こちらは、ハッブル宇宙望遠鏡が観測した30個の原始惑星系円盤。いずれもオリオン座の方向にある「オリオン大星雲（M42）」とその周辺にあります。 原始惑星系円盤は、生まれたばかりの若い星を取り巻くガスと塵（ダスト）の円盤で…",
+      "image": null,
+      "published": "2026-12-06T07:57:17+00:00",
+      "source": "sorae",
+      "source_id": "sorae",
+      "lang": "ja"
+    },
+    {
+      "title": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
+      "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+      "summary": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator’s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx i…",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
+      "published": "2026-12-06T06:00:31Z",
+      "source": "European Spaceflight",
+      "source_id": "spaceflightnews",
+      "lang": "en",
+      "title_ja_broken": false
+    },
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a profes…",
+      "image": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+      "published": "2026-12-06T05:05:00Z",
+      "source": "NASA",
+      "source_id": "spaceflightnews",
+      "lang": "en",
+      "title_ja_broken": false
+    },
+    {
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
+      "image": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+      "published": "2026-12-06T02:37:57+00:00",
+      "source": "Space.com",
+      "source_id": "space_com",
+      "lang": "en",
+      "title_ja_broken": false
+    },
+    {
+      "title": "スペースX、アメリカ国家偵察局の「NROL-132」を実施 低軌道衛星群で16回目",
+      "url": "https://sorae.info/ssn/20261206-nrol-132.html",
+      "summary": "SpaceX（スペースX）は日本時間2026年12月6日、ヴァンデンバーグ宇宙軍基地から「Falcon 9（ファルコン9）」ロケットを打ち上げました。搭載されていたのはNRO（アメリカ国家偵察局）のペイロードで、NROは…",
+      "image": "https://sorae.info/wp-content/uploads/2026/12/20261206-nrol-132.jpg",
+      "published": "2026-12-06T01:44:33+00:00",
+      "source": "sorae",
+      "source_id": "sorae",
+      "lang": "ja"
+    },
+    {
+      "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
+      "url": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
+      "summary": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
+      "image": null,
+      "published": "2026-12-05T21:54:24+00:00",
+      "source": "Universe Today",
+      "source_id": "universetoday",
+      "lang": "en",
+      "title_ja_broken": false,
+      "body_skip": "no_body"
+    },
     {
       "title": "US official: China tested a new kind of space weapon nobody else has",
       "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
