@@ -742,6 +742,9 @@ def _paragraphs(text: str) -> list[str]:
     return paras
 
 
+_EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+
+
 def shorten_summary(text: str, limit: int = NEWS_SUMMARY_MAX) -> str:
     """要約を指定字数までに切り詰める。
 
@@ -926,6 +929,12 @@ class Builder:
         self.news_raw = load_news()
         self.launches_raw = _load_json("launches.json").get("items", [])
         self.papers_raw = _load_json("papers.json").get("items", [])
+        # arXiv の抄録に著者のメールアドレスが混ざることがある。配信側（Cloudflare）が
+        # それを /cdn-cgi/l/email-protection へのリンクに置き換え、404 のリンクになる
+        # （2026-12-09 の全数検査）。他人のアドレスを載せる理由もないので外す。
+        for p in self.papers_raw:
+            if isinstance(p.get("summary"), str) and "@" in p["summary"]:
+                p["summary"] = _EMAIL_RE.sub("", p["summary"])
         self.procurement_raw = _load_json("procurement.json").get("items", [])
         # 言語ごとに実際に出力したパスを記録（sitemap生成に使う）
         self.paths_by_lang: dict[str, list[str]] = {l: [] for l in config.LANGS}
@@ -1790,8 +1799,53 @@ class Builder:
         config.DIST_DIR.mkdir(parents=True)
         for lang in config.LANGS:
             self.build_lang(lang)
+        self.prune_missing_alternates()
         self.write_extras()
         print(f"=== done → {config.DIST_DIR} ===")
+
+    # 言語切り替え（左メニューの JA/EN）と <link rel="alternate" hreflang> は、
+    # テンプレートが全言語ぶん無条件に出す。ところが英語版を作らないページ
+    # （日本語だけの記事・英語ソースが少なくページ数が少ない news/・topics/ の
+    # 後ろのページ・procurement/ など）もあり、2026-12-09 の全数検査で
+    # /en/... への切れたリンクが 310件あった。ページは消さず URL も変えず、
+    # 全言語を出力し終えたあとで、実在しない言語版へのリンクだけを外す。
+    _ALT_LINK_RE = re.compile(
+        r'[ \t]*<link rel="alternate" hreflang="[A-Za-z-]+" href="([^"]+)">[ \t]*\n?')
+    _ALT_A_RE = re.compile(
+        r'[ \t]*<a href="([^"]+)" class="[^"]*" hreflang="[A-Za-z-]+">[^<]*</a>[ \t]*\n?')
+
+    def prune_missing_alternates(self) -> None:
+        base = self.base_url + "/"
+
+        def exists(href: str) -> bool:
+            if not href.startswith(base):
+                return True
+            rel = href[len(base):]
+            target = config.DIST_DIR / rel
+            if not rel or rel.endswith("/"):
+                return (target / "index.html").exists()
+            return target.exists()
+
+        n_files = n_links = 0
+        for f in config.DIST_DIR.rglob("index.html"):
+            src = f.read_text(encoding="utf-8")
+            if "hreflang=" not in src:
+                continue
+            removed = 0
+
+            def drop(m):
+                nonlocal removed
+                if exists(m.group(1)):
+                    return m.group(0)
+                removed += 1
+                return ""
+
+            out = self._ALT_A_RE.sub(drop, self._ALT_LINK_RE.sub(drop, src))
+            if removed:
+                f.write_text(out, encoding="utf-8")
+                n_files += 1
+                n_links += removed
+        print(f"  alternates: 実在しない言語版へのリンク {n_links}件を {n_files}ページから外した")
 
 
 _FOUR04_TPL = """{% extends "base.html" %}
