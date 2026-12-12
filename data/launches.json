@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:40:11.263819+00:00",
+  "generated_at": "2026-12-12T09:36:13.472859+00:00",
   "count": 200,
   "items": [
     {
@@ -124,12 +124,12 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "name": "Falcon 9 Block 5 | USSF-491",
       "net": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
       "net_precision": "Minute",
-      "status": "TBC",
-      "status_name": "To Be Confirmed",
+      "status": "Go",
+      "status_name": "Go for Launch",
       "provider": "SpaceX",
       "provider_country": "USA",
       "provider_url": "https://www.spacex.com/",
@@ -139,11 +139,11 @@
       "pad_lon": "-120.611",
       "location": "Vandenberg SFB, CA, USA",
       "country": "USA",
-      "mission": "USSF-xxx (\"R-8\")",
+      "mission": "USSF-491",
       "mission_type": "Government/Top Secret",
-      "mission_description": "Note: USSF official designation is TBD. A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Join…",
+      "mission_description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongsid…",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "webcast": null,
+      "webcast": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
       "upcoming": true
     },
     {
