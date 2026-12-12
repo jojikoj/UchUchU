@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UchUchU//Launch Schedule//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UchUchU 中国航天科技集団（CASC）の打ち上げ
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5ce59e3a-c343-430f-ae4e-e608ba536754@uchuchu.tech
+DTSTAMP:20261212T094217Z
+DTSTART:20261214T072500Z
+DTEND:20261214T082500Z
+SUMMARY:Long March 12 | SatNet LEO Group TBD?
+LOCATION:Wenchang Space Launch Site\, People's Republic of China
+DESCRIPTION:China Aerospace Science and Technology Corporation / Long March 12 / SatNet LEO Group TBD? / Go for Launch
+URL:https://uchuchu.tech/launches/provider/casc/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d8c3ba-e676-4366-b3fe-5769486a91ce@uchuchu.tech
+DTSTAMP:20261212T094217Z
+DTSTART:20261220T230000Z
+DTEND:20261221T000000Z
+SUMMARY:Long March 8A | SatNet LEO Group TBD?
+LOCATION:Wenchang Space Launch Site\, People's Republic of China
+DESCRIPTION:China Aerospace Science and Technology Corporation / Long March 8A / SatNet LEO Group TBD? / To Be Confirmed
+URL:https://uchuchu.tech/launches/provider/casc/
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
