@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:34:46.346447+00:00",
-  "count": 7568,
+  "generated_at": "2026-12-13T09:37:11.250168+00:00",
+  "count": 7576,
   "sources": {
     "jaxa": 20,
     "naoj": 18,
@@ -8,13 +8,13 @@
     "spacemedia": 20,
     "sorabatake": 10,
     "astroarts": 0,
-    "wired_jp": 4,
+    "wired_jp": 6,
     "gizmodo_jp": 3,
     "karapaia": 1,
     "nasa": 10,
     "esa": 0,
     "esa_science": 15,
-    "spacenews": 13,
+    "spacenews": 12,
     "spaceflightnow": 10,
     "nasaspaceflight": 10,
     "payloadspace": 13,
@@ -24,10 +24,96 @@
     "arstechnica": 20,
     "phys_space": 30,
     "skyandtelescope": 0,
-    "teslarati": 0,
+    "teslarati": 4,
     "spaceflightnews": 300
   },
   "items": [
+    {
+      "title": "天の川銀河の史上、最も詳細な3次元地図が公開された",
+      "url": "https://wired.jp/article/the-gaia-mission-keeps-unlocking-secrets-of-the-galaxy/",
+      "summary": "約1兆5,000億回の観測をもとに、欧州宇宙機関が史上最も詳細な天の川銀河の3次元地図を公開した。系外惑星とみられる数千個の天体や23個の休眠ブラックホールが見つかり、銀河の構造や進化の解明につながりそうだ。",
+      "image": "https://media.wired.jp/photos/6b18d0f0c2e1cf1b05e5b452/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg",
+      "published": "2026-12-13T08:00:00+00:00",
+      "source": "WIRED.jp",
+      "source_id": "wired_jp",
+      "lang": "ja"
+    },
+    {
+      "title": "スペースX、「NROL-53」の打ち上げを実施 アメリカ国家偵察局の2026年最後のミッション",
+      "url": "https://sorae.info/ssn/20261213-nrol-53.html",
+      "summary": "SpaceX（スペースX）は日本時間2026年12月11日、ヴァンデンバーグ宇宙軍基地から「Falcon 9（ファルコン9）」ロケットを打ち上げました。搭載されていたのはNRO（アメリカ国家偵察局）のペイロードで、NRO…",
+      "image": "https://sorae.info/wp-content/uploads/2026/12/nrol-53-th.jpg",
+      "published": "2026-12-13T05:39:56+00:00",
+      "source": "sorae",
+      "source_id": "sorae",
+      "lang": "ja"
+    },
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
+      "published": "2026-12-13T05:05:00Z",
+      "source": "NASA",
+      "source_id": "spaceflightnews",
+      "lang": "en",
+      "title_ja_broken": false
+    },
+    {
+      "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
+      "url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
+      "summary": "The role of artificial intelligence (AI) in astronomy and planetary science has drastically increased in the last few years, including for data analysis, spacecraft and telescope automation, image resolution, and exoplanet discovery. While the scientific community continues to hone and improve AI’s role in their respec…",
+      "image": null,
+      "published": "2026-12-13T02:46:37+00:00",
+      "source": "Universe Today",
+      "source_id": "universetoday",
+      "lang": "en",
+      "title_ja_broken": false,
+      "body_skip": "no_body"
+    },
+    {
+      "title": "クマムシの驚異的な乾燥耐性、その謎の解明に一歩近づいた",
+      "url": "https://wired.jp/article/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "summary": "極端な温度や放射線に耐え、宇宙の真空状態でも生き延びたことがあるクマムシ。新たな研究により、水分を失う前から極度の乾燥に適応した細胞構造を備えていることが明らかになった。",
+      "image": "https://media.wired.jp/photos/6b192eb5f3722c59c87618a7/master/pass/GettyImages-490280908%20(1).jpg",
+      "published": "2026-12-13T00:00:00+00:00",
+      "source": "WIRED.jp",
+      "source_id": "wired_jp",
+      "lang": "ja"
+    },
+    {
+      "title": "暗視ゴーグル対応、電波ステルス...軍用スマホはニッチ機能が盛りだくさん",
+      "url": "https://www.gizmodo.jp/article/2612-galaxy-s26-defence-edition/",
+      "summary": "Samsungが欧州の軍隊向けに発表したGalaxy S26 Defence Editionは、ハードウェアレベルの電波遮断機能や暗視ゴーグル対応のピクセル制御画面を備え、複数の国の軍で試験運用が始まっている。",
+      "image": "https://media.loom-app.com/loom/2026/12/10/4e4e9cb2-68f4-4346-83cb-d2c40d075e2b/original.jpg?w=1200",
+      "published": "2026-12-12T23:00:00+00:00",
+      "source": "ギズモード・ジャパン",
+      "source_id": "gizmodo_jp",
+      "lang": "ja"
+    },
+    {
+      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+      "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+      "summary": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
+      "image": null,
+      "published": "2026-12-12T22:33:34+00:00",
+      "source": "Universe Today",
+      "source_id": "universetoday",
+      "lang": "en",
+      "title_ja_broken": false,
+      "body_skip": "no_body"
+    },
+    {
+      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
+      "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+      "summary": "Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved in the talks, was “Fake news.” The response came from a column written by Charles Gasparino and published earlier that day, which stated that…",
+      "image": null,
+      "published": "2026-12-12T15:50:15+00:00",
+      "source": "Teslarati",
+      "source_id": "teslarati",
+      "lang": "en",
+      "title_ja_broken": false
+    },
     {
       "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
       "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
