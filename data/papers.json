@@ -1,7 +1,1966 @@
 {
-  "generated_at": "2026-12-15T21:35:46.727247+00:00",
-  "count": 10128,
+  "generated_at": "2026-12-16T09:37:17.939763+00:00",
+  "count": 10247,
   "items": [
+    {
+      "title": "Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks",
+      "url": "https://arxiv.org/abs/2612.25147v1",
+      "pdf": "https://arxiv.org/pdf/2612.25147v1",
+      "summary": "We report the discovery and confirmation of two new systems of transiting exocomets, WISE J045959.96-084136.7 and TYC 8830-410-1, doubling the number of transiting exocomet systems. These systems were detected through comprehensive analysis of archival TESS data of extreme debris disk hosts, which are hypothesized to be undergoing a transient period of increased dynamical activity that could perturb planetesimals. We identify 76 distinct exocomet transits in J045959.96-084136.7 across three sect…",
+      "authors": [
+        "Aislyn Bell",
+        "Meredith A. MacGregor",
+        "Ward S. Howard",
+        "Adalyn Gibson",
+        "Tobin M. Wainer",
+        "Darryl Z. Seligman",
+        "Adina D. Feinstein"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T18:59:31+00:00"
+    },
+    {
+      "title": "A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy",
+      "url": "https://arxiv.org/abs/2612.25143v1",
+      "pdf": "https://arxiv.org/pdf/2612.25143v1",
+      "summary": "We present the first strong lensing (SL) mass model of a galaxy cluster constructed from Nancy Grace Roman Space Telescope (Roman) wide-field imaging and grism spectroscopy. The lens, ACT-CL J0330-5227 (ACTCL0330; $z_{\\mathrm{d}}=0.44$), lies behind the Roman commissioning target Abell 3128 ($z=0.06$). Where ground-based observations identified a single arc, the Roman imaging resolves 11 multiple images of three distinct background galaxies. The Roman grism spectroscopy independently measures th…",
+      "authors": [
+        "Lukas J. Furtak",
+        "Vasily Kokorev",
+        "Pierluigi Rinaldi",
+        "John Chisholm",
+        "Joseph F. V. Allingham",
+        "Adi Zitrin",
+        "Miriam Golubchik",
+        "Steven L. Finkelstein"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-15T18:58:56+00:00"
+    },
+    {
+      "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
+      "url": "https://arxiv.org/abs/2612.25120v1",
+      "pdf": "https://arxiv.org/pdf/2612.25120v1",
+      "summary": "Determining the prevalence of life in the Solar neighborhood requires the atmospheric characterization of a few dozen nearby temperate terrestrial exoplanets. This requirement drives the architecture selection for the LIFE space mission, which features a formation-flying nulling interferometer observing in the mid-infrared. To facilitate this selection process, we develop an end-to-end framework to estimate the exoplanet detection yield of an arbitrary instrument architecture while explicitly co…",
+      "authors": [
+        "Philipp A. Huber",
+        "Felix A. Dannert",
+        "Romain Laugier",
+        "Jonah T. Hansen",
+        "Adrian M. Glauser",
+        "Sascha P. Quanz",
+        "LIFE Collaboration"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T18:53:04+00:00"
+    },
+    {
+      "title": "Learning AGN Properties from Redshift to Black Hole Mass with Low-Resolution Gaia XP Spectra",
+      "url": "https://arxiv.org/abs/2612.25090v1",
+      "pdf": "https://arxiv.org/pdf/2612.25090v1",
+      "summary": "Large samples of property measurements for active galactic nuclei (AGN) are critical for studies of AGN astrophysics and cosmology. Such measurements typically rely on higher-resolution spectra, but low-resolution spectra also encode AGN properties. We investigate the information content of the low-resolution Gaia XP spectra of AGN, using $\\sim$115,000 sources with spectra released in Gaia DR3 identified in the Quaia quasar catalog. Using transformer-based networks, we train models to predict re…",
+      "authors": [
+        "Paul Gontard",
+        "Kate Storey-Fisher",
+        "Risa H. Wechsler",
+        "Andjelka Kovačević",
+        "Dragana Ilić",
+        "Nandita Das"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T18:42:55+00:00"
+    },
+    {
+      "title": "Orbital eccentricity or detector noise? The case of GW191204_171526",
+      "url": "https://arxiv.org/abs/2612.25082v1",
+      "pdf": "https://arxiv.org/pdf/2612.25082v1",
+      "summary": "Orbital eccentricity is a key signature of dynamical binary formation, but a robust claim requires knowing how often detector noise alone mimics it. We present a framework that combines inference with independent eccentric waveform families, physical consistency tests and a calibration of the Bayes factor in real detector noise, and apply it to GW191204_171526, a novel eccentric binary black-hole candidate with the most consistent support for orbital eccentricity in our analysis of LIGO-Virgo-KA…",
+      "authors": [
+        "Unai Razkin-Zufiaur",
+        "Antoni Ramos-Buades",
+        "Nicholas Cosentino",
+        "Andrés Álvarez",
+        "Jorge Valencia",
+        "Yumeng Xu",
+        "Maria Rosselló-Sastre",
+        "Joan Llobera-Querol"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T18:40:59+00:00"
+    },
+    {
+      "title": "Optical Emission-Line Monitoring of the CGCG 077-102 Pair: Gas Dynamics and the AGN Spectral Imprint of NED02",
+      "url": "https://arxiv.org/abs/2612.25067v1",
+      "pdf": "https://arxiv.org/pdf/2612.25067v1",
+      "summary": "CGCG 077-102 NED02 is a Seyfert 1.5 galaxy near the core of the Abell 2063 cluster, 10.5 kpc in projection from the passive galaxy NED01 and offset by 650 km s$^{-1}$ in line-of-sight velocity. We analyze an archival DESI spectrum of NED02 alongside 13 nights of MISTRAL spectroscopy from the Observatoire de Haute-Provence spanning 147 days in 2024. In the DESI spectrum, each narrow line has a core blueshifted by 35 km s$^{-1}$ relative to the stars and a second component blueshifted by 220 km s$…",
+      "authors": [
+        "J. T. Harry",
+        "M. P. Ulmer",
+        "C. Adami"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T18:36:33+00:00"
+    },
+    {
+      "title": "Study of thermal annealing recovery of silicon photomultipliers irradiated during LHC Run 3",
+      "url": "https://arxiv.org/abs/2612.25033v1",
+      "pdf": "https://arxiv.org/pdf/2612.25033v1",
+      "summary": "Silicon photomultipliers (SiPMs) are increasingly used in a broad range of applications. Their use in high-radiation environments requires a detailed understanding of radiation-damage build-up and recovery mechanisms to ensure reliable long-term operation. Low-temperature operation and thermal annealing are commonly employed to mitigate the effects of radiation-induced defects and preserve detector performance. We studied the radiation-damage build-up and annealing recovery in 18 Hamamatsu S1336…",
+      "authors": [
+        "A. Di Mauro",
+        "R. Liotino",
+        "M. N. Mazziotta",
+        "E. Nappi",
+        "N. Nicassio",
+        "M. K. Odeyinde",
+        "V. Peskov",
+        "G. Volpe"
+      ],
+      "categories": [
+        "physics.ins-det",
+        "astro-ph.IM",
+        "hep-ex"
+      ],
+      "published": "2026-12-15T18:17:19+00:00"
+    },
+    {
+      "title": "Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution",
+      "url": "https://arxiv.org/abs/2612.25031v1",
+      "pdf": "https://arxiv.org/pdf/2612.25031v1",
+      "summary": "The radius distribution of small, close-in exoplanets is predicted to evolve with stellar age. Measuring this evolution requires comparing occurrence rates across age-selected stellar subsamples. Small sample sizes and imprecise stellar ages have historically prevented robust inference. We present a simulation-based inference framework for the planet radius distribution, coupling a forward model of transit survey observations, including per-star detection completeness and radius measurement nois…",
+      "authors": [
+        "Anne Dattilo",
+        "Eric B. Ford"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T18:16:48+00:00"
+    },
+    {
+      "title": "Training Convolutional Neural Networks on morphological annotations to automate the classification of double-lobed radio galaxies",
+      "url": "https://arxiv.org/abs/2612.25004v1",
+      "pdf": "https://arxiv.org/pdf/2612.25004v1",
+      "summary": "We explore a combination of morphological annotations and deep learning to automate the identification of double-lobed radio sources from the Rapid ASKAP Continuum Survey (RACS). We create multiple morphological tags defined by specific criteria, including the presence or absence of features such as cores, jets, tails or plumes, and double lobes. We annotate 3,252 complex multi-Gaussian sources from RACS using these tags. We focus on 'double-lobed' sources for deep learning while excluding sourc…",
+      "authors": [
+        "A. Alam",
+        "K. A. Pimbblet",
+        "Y. A. Gordon"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T18:03:29+00:00"
+    },
+    {
+      "title": "Outer Lagrangian point mass loss is a crucial but underappreciated process in massive binary evolution",
+      "url": "https://arxiv.org/abs/2612.24991v1",
+      "pdf": "https://arxiv.org/pdf/2612.24991v1",
+      "summary": "Two observational puzzles challenge our understanding of massive binary evolution: the scarcity of long-period Wolf-Rayet (WR) binaries and the higher component masses of observed wind-fed black hole high-mass X-ray binaries (BH-HMXBs) compared with model predictions. Both populations can represent stages in gravitational-wave source formation, with mass transfer between massive stars playing a central role in shaping their evolution. Here, we incorporate mass loss through the outer Lagrangian p…",
+      "authors": [
+        "Zepei Xing",
+        "Vicky Kalogera",
+        "Jeff Andrews",
+        "Max Briel",
+        "Abhishek Chattaraj",
+        "Seth Gossage",
+        "Philipp M. Srivastava"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T17:56:19+00:00"
+    },
+    {
+      "title": "Exomoon searches in stellar light curves within seconds using vernier coordinates",
+      "url": "https://arxiv.org/abs/2612.24953v1",
+      "pdf": "https://arxiv.org/pdf/2612.24953v1",
+      "summary": "The planets of the Solar System host hundreds of moons, but no moon around an extrasolar planet (exomoon) has been confirmed. In space-based stellar photometry, photodynamical transit searches compare the Bayesian evidence of planet-moon and planet-only models, but current software needs hours per planet, too slow for Kepler and soon PLATO. Moreover, because transits sample the moon's orbit only once per planetary revolution, its period posterior fractures into hundreds of narrow aliases, which…",
+      "authors": [
+        "Michael Hippke",
+        "René Heller"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T17:36:42+00:00"
+    },
+    {
+      "title": "Probing Kink-Driven Nonthermal Emission in Jets Using 3D PIC Simulations",
+      "url": "https://arxiv.org/abs/2612.24930v1",
+      "pdf": "https://arxiv.org/pdf/2612.24930v1",
+      "summary": "Relativistic jets are thought to be magnetically dominated at launch, raising the question of how magnetic energy is transferred to the particles that produce their nonthermal emission. One candidate is the kink instability, a helical distortion of the jet that can drive magnetic dissipation. We use three- dimensional particle-in-cell simulations of a jet column with and without synchrotron cooling to study how radiative losses affect the instability and the polarization of the emitted light. St…",
+      "authors": [
+        "Mehrnoosh Rahbardar",
+        "Alexander Chen",
+        "Yajie Yuan"
+      ],
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T17:25:10+00:00"
+    },
+    {
+      "title": "SN2024kth, a fast-evolving suspected Type Ib/Ibn supernova",
+      "url": "https://arxiv.org/abs/2612.24926v1",
+      "pdf": "https://arxiv.org/pdf/2612.24926v1",
+      "summary": "We report on follow-up observations of SN2024kth, a fast-evolving transient identified in the Zwicky Transient Facility (ZTF) data stream. We find its redshift to be $z = 0.0672$, and its peak $g$-band absolute magnitude to be $M_g \\simeq -19.0$ mag. It rose to peak and faded to half maximum in $\\sim 6$ days, and was blue at peak ($g-r \\sim -0.3$ mag) but quickly became redder post-peak. Spectroscopic follow-up revealed a P-Cygni HeI$λ$5876 feature. We conclude that it is either a fast Type Ib o…",
+      "authors": [
+        "Zoë McGrath",
+        "Daniel A. Perley",
+        "Anna Y. Q. Ho",
+        "Anjasha Gangopadhyay",
+        "Jesper Sollerman",
+        "Aleksandra Bochenek",
+        "Tracy X. Chen",
+        "Michael W. Coughlin"
+      ],
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T17:23:35+00:00"
+    },
+    {
+      "title": "Reconstructing and interpreting waveform deviations in gravitational-wave astronomy",
+      "url": "https://arxiv.org/abs/2612.24908v1",
+      "pdf": "https://arxiv.org/pdf/2612.24908v1",
+      "summary": "Robustly characterizing the properties of compact binaries, testing general relativity, and probing astrophysical environments are key science objectives of gravitational-wave astronomy. Pursuing them requires comparing different waveform models to determine which best describes the data. Each model requires its own analysis, which ties the data characterization to the model used to interpret it. This is a significant limitation when the available models are incomplete or inaccurate, and repeati…",
+      "authors": [
+        "Rafael M. Santos",
+        "Francisco Duque",
+        "Alexandre Toubiana",
+        "Jonathan R. Gair",
+        "Davide Gerosa"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T17:15:56+00:00"
+    },
+    {
+      "title": "SBM1 mode of the RPW/Solar Orbiter instrument as a pathfinder of solar wind irregularities in the interplanetary space",
+      "url": "https://arxiv.org/abs/2612.24896v1",
+      "pdf": "https://arxiv.org/pdf/2612.24896v1",
+      "summary": "Discontinuities and irregularities in large-scale solar wind (SW) structures are one of the main sources of disturbances that are transferred from the Sun to the Earth's magnetosphere and cause various space weather phenomena. The paper analyzes the possibility of using SBM1 trigger events of the RPW instrument of the Solar Orbiter space mission as markers of the presence of compression regions and other irregularities in the SW streams. Using examples, it is shown that multiple SBM1 trigger eve…",
+      "authors": [
+        "D. L. Chechotkin",
+        "O. V. Dudnik",
+        "O. V. Yakovlev"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "physics.space-ph"
+      ],
+      "published": "2026-12-15T17:08:48+00:00"
+    },
+    {
+      "title": "Stellar Rotation in Open Clusters: Exploring Rotational Properties in 20 Clusters with Different Ages and Metallicities",
+      "url": "https://arxiv.org/abs/2612.24892v1",
+      "pdf": "https://arxiv.org/pdf/2612.24892v1",
+      "summary": "Open clusters (OCs) provide powerful benchmarks for investigating stellar rotation and its dependence on both age and chemical composition. In this study, we present a systematic analysis of the rotational properties of 20 OCs spanning a wide range of ages (~4 Myr to 2.5 Gyr) and metallicities ($-0.47 \\le \\mathrm{[Fe/H]} \\le +0.14$ dex). This analysis combines spectroscopic projected rotational velocities ($v \\sin i$; Gold Group, 834 stars) with equatorial velocities ($V_{\\mathrm{eq}}$; Silver G…",
+      "authors": [
+        "Ahmet Usta",
+        "Cenk Kayhan",
+        "Inci Akkaya-Oralhan"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T17:06:12+00:00"
+    },
+    {
+      "title": "XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps",
+      "url": "https://arxiv.org/abs/2612.24882v1",
+      "pdf": "https://arxiv.org/pdf/2612.24882v1",
+      "summary": "OB stars live fast and furiously, shape galaxy evolution, trace star formation, and usually experience binary interaction. We present XPOB3, a catalog of OB-type stars in the Galactic Disk, built from Gaia DR3 XP spectrophotometry, parallaxes and 3D dust maps. We derive extinction, intrinsic brightness, color and distance, with data-driven templates. We calibrate and validate $T_{\\rm eff}$ empirically with SDSS-V, LAMOST and IACOB. We also estimate mass, age, and luminosity from single-star isoc…",
+      "authors": [
+        "Alexander Laroche",
+        "Joshua S. Speagle",
+        "Maria R. Drout"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T16:59:27+00:00"
+    },
+    {
+      "title": "Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral",
+      "url": "https://arxiv.org/abs/2612.24871v1",
+      "pdf": "https://arxiv.org/pdf/2612.24871v1",
+      "summary": "The elevated Bond albedo and flat panchromatic transmission spectrum of the benchmark sub-Neptune GJ 1214 b present a challenge that aerosol models have struggled to simultaneously explain. Here, we study how microphysical clouds, hazes, and their interactions shape the reflected light of warm sub-Neptunes, using a grid of coupled cloud-haze CARMA simulations spanning a wide range of metallicities, haze production rates, vertical mixing strengths, and cloud-haze interaction strengths. Weak verti…",
+      "authors": [
+        "Vighnesh Nagpal",
+        "Maria E. Steinrueck",
+        "Diana Powell",
+        "Peter Gao",
+        "Caroline Piaulet-Ghorayeb",
+        "Natasha E. Batalha"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-15T16:53:46+00:00"
+    },
+    {
+      "title": "Galactic streaming motions across different stellar populations in Gaia DR4",
+      "url": "https://arxiv.org/abs/2612.24818v1",
+      "pdf": "https://arxiv.org/pdf/2612.24818v1",
+      "summary": "We investigate the kinematics of two distinct samples of young and old giant stars across the Galactic disc using Gaia Data Release 4. The obtained maps exhibit significant streaming motions, apparent in both stellar populations. The maps of the Galactic azimuthal velocity $V_φ$ reveal systematic variations (enhancements and dips) as a function of Galactocentric radius and azimuth. Projected onto the Galactic plane, these manifest as arch-like features spanning at least 4 to 8 kpc in length with…",
+      "authors": [
+        "E. Poggio",
+        "R. J. J. Grand",
+        "S. Khanna",
+        "R. Drimmel",
+        "R. Bieri",
+        "F. Fragkoudi",
+        "F. A. Gómez",
+        "R. Pakmor"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T16:32:06+00:00"
+    },
+    {
+      "title": "Going beyond next-to-leading order: quantifying uncertainties in the Fermi liquid description of dense nuclear matter",
+      "url": "https://arxiv.org/abs/2612.24814v1",
+      "pdf": "https://arxiv.org/pdf/2612.24814v1",
+      "summary": "Fermi liquid theory provides a description of degenerate fermionic matter at low temperature. In this work, we extend the Sommerfeld expansion of Fermi liquid theory in temperature from next-to-leading order to next-to-next-to-leading order, allowing us to access enough orders to perform uncertainty quantification on the series. We apply this extended prescription to a beyond mean field theory equation of state, and quantify the uncertainties from all missing higher orders by employing the BUQEY…",
+      "authors": [
+        "Alexandra C. Semposki",
+        "Sudhanva Lalit",
+        "Mia L. Kumamoto"
+      ],
+      "categories": [
+        "nucl-th",
+        "astro-ph.HE",
+        "physics.data-an"
+      ],
+      "published": "2026-12-15T16:30:10+00:00"
+    },
+    {
+      "title": "Starlink Takes Flight: High-Bandwidth Communication for Scientific Ballooning",
+      "url": "https://arxiv.org/abs/2612.24798v1",
+      "pdf": "https://arxiv.org/pdf/2612.24798v1",
+      "summary": "Scientific balloon missions have long been constrained by limited-bandwidth communications, which restrict real-time telemetry, data transfer, and monitoring. In 2023, the Super-pressure Balloon-borne Imaging Telescope (SuperBIT) became the first scientific balloon mission to successfully integrate and use SpaceX's Starlink, enabling high-speed, low-latency communications from the stratosphere. With Starlink, SuperBIT achieved data-transfer speeds ranging from 1 Mbps to over 100 Mbps, with an av…",
+      "authors": [
+        "Emaad Paracha",
+        "Steven J. Benton",
+        "Aurelien A. Fraisse",
+        "Ajay S. Gill",
+        "John W. Hartley",
+        "Bradley Holder",
+        "William C. Jones",
+        "Lun Li"
+      ],
+      "categories": [
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T16:20:49+00:00"
+    },
+    {
+      "title": "Disentangling hidden accretion and stratified ejection in the Class 0 protostar Serpens SMM3 with JWST/NIRSpec observations",
+      "url": "https://arxiv.org/abs/2612.24775v1",
+      "pdf": "https://arxiv.org/pdf/2612.24775v1",
+      "summary": "We present new James Webb Space Telescope NIRSpec 1.7-5.3 $μ$m observations of the SMM3 Class 0 protostellar object. The system exhibits the prototypical characteristics of young protostellar embedded systems. Both of its near-infrared-(NIR) based accretion and ejection tracers are analyzed concurrently. The blueshifted high velocity jet exhibits a stratified structure revealed by the respective collimation of the near-infrared H2, [Fe II], and CO ro-vibrational lines ($Δv$=1), and their relativ…",
+      "authors": [
+        "Valentin J. M. Le Gouellec",
+        "Thomas P. Greene",
+        "Gaspard Duchêne",
+        "Doug Johnstone",
+        "Alessio Caratti o Garatti",
+        "Ewine F. van Dishoeck",
+        "Antoine Gusdorf",
+        "Daniel Harsono"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T16:12:23+00:00"
+    },
+    {
+      "title": "Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability",
+      "url": "https://arxiv.org/abs/2612.24772v1",
+      "pdf": "https://arxiv.org/pdf/2612.24772v1",
+      "summary": "Core-collapse supernovae emit most of the gravitational binding energy liberated during collapse as neutrinos, making the neutrino burst one of the most direct probes of the central engine of stellar collapse. This review summarizes the current understanding of supernova neutrino emission from collapse through protoneutron-star cooling, with emphasis on the physical ingredients that determine the source-frame luminosities, spectra, and temporal structure of the signal. We discuss how microphysic…",
+      "authors": [
+        "Yudai Suwa"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T16:11:14+00:00"
+    },
+    {
+      "title": "RAPHA - RAndom PHased Arrays for data dimensionality reduction in radio astronomy: from compressed acquisition to image formation",
+      "url": "https://arxiv.org/abs/2612.24758v1",
+      "pdf": "https://arxiv.org/pdf/2612.24758v1",
+      "summary": "Synthesis imaging by radio interferometry (RI) is a powerful technique in astronomy, deploying antenna arrays to observe the radio sky with otherwise inaccessible angular resolution and sensitivity. Ambitious science goals for astrophysics and cosmology have driven the development of a new generation of arrays with higher specifications. The resulting data deluge places severe pressure on the storage and transfer capacities of telescope pipelines. Compression techniques delivering drastic dimens…",
+      "authors": [
+        "Chung San Chu",
+        "Olivier Leblanc",
+        "David Leeb",
+        "Arwa Dabbech",
+        "Laurent Jacques",
+        "Yves Wiaux"
+      ],
+      "categories": [
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T16:05:18+00:00"
+    },
+    {
+      "title": "Neutron stars or primordial black holes? What the strain data of a sub-solar candidate can decide",
+      "url": "https://arxiv.org/abs/2612.24744v1",
+      "pdf": "https://arxiv.org/pdf/2612.24744v1",
+      "summary": "A compact binary lighter than the Sun would point to a new formation channel: its components could be primordial black holes (PBHs) or sub-solar neutron stars (NSs). Tides separate the two, but candidates are found near the detection threshold, in a single realisation of detector noise. We compare NS and PBH binaries by their Bayes factor $\\mathcal{B}$, with the NS hypothesis drawn from a nuclear equation-of-state posterior, at an optimal network signal-to-noise ratio of 9 and for components bet…",
+      "authors": [
+        "Prashant Thakur"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "published": "2026-12-15T15:58:40+00:00"
+    },
+    {
+      "title": "Enhanced Mass Loss in Off-Axis Stellar Collisions Involving Terminal-Age Main-Sequence Stars",
+      "url": "https://arxiv.org/abs/2612.24725v1",
+      "pdf": "https://arxiv.org/pdf/2612.24725v1",
+      "summary": "Stellar collisions are frequent in dense star clusters and may produce blue stragglers and intermediate-mass black hole progenitors. $N$-body cluster simulations usually treat these events with sticky-sphere approximations or fitting formulae calibrated on collisions between low-mass main-sequence stars, and the mass loss from collisions involving massive, evolved stars is poorly constrained. We present high-resolution smoothed-particle hydrodynamics (SPH) simulations of collisions of a $60\\,\\ma…",
+      "authors": [
+        "Julian Leon Saling",
+        "Michela Mapelli",
+        "M. Paola Vaccaro",
+        "Irene Paulus"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T15:50:17+00:00"
+    },
+    {
+      "title": "Theoretical Models for Repeating Partial TDEs",
+      "url": "https://arxiv.org/abs/2612.24714v1",
+      "pdf": "https://arxiv.org/pdf/2612.24714v1",
+      "summary": "Repeating partial tidal disruption events (rpTDEs) are periodic nuclear transients, illuminating the dynamics of stars on tightly bound orbits around massive black holes (MBHs). This chapter reviews their theoretical foundations. We first compare two formation channels: the standard loss-cone scattering, which predicts low rates for observed candidates, and the Hills capture mechanism from disrupted tight binaries, which better matches observations but requires a population of near-contact binar…",
+      "authors": [
+        "Ananya Bandopadhyay",
+        "Chang Liu",
+        "Zhen Pan",
+        "Philippe Z. Yao",
+        "Rong-Feng Shen"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T15:44:46+00:00"
+    },
+    {
+      "title": "Searching for Population III stars: first constraints from a JWST/NIRSpec IFU survey around massive galaxies at reionization",
+      "url": "https://arxiv.org/abs/2612.24664v1",
+      "pdf": "https://arxiv.org/pdf/2612.24664v1",
+      "summary": "We present JWST/NIRSpec medium-resolution integral-field spectroscopy of eight massive galaxies at $7 10^9 M_{\\odot}$) and a corresponding number-density upper limit of $(1.2-3.4) \\times 10^{-5}$ cMpc$^{-3}$ (for two different assumptions of the SMF) at $z \\sim 8$. These observational limits remain consistent with theoretical predictions, primarily owing to the rapid fading of He II emission following a burst of star formation, which restricts our sensitivity to the brief luminous phase of very…",
+      "authors": [
+        "A. Calabrò",
+        "L. Pentericci",
+        "A. Venditti",
+        "E. Parlanti",
+        "S. Knabel",
+        "A. Fontana",
+        "T. Treu",
+        "L. Graziani"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T15:23:43+00:00"
+    },
+    {
+      "title": "QED Corrections to Photon Polarisation in Kerr Scattering",
+      "url": "https://arxiv.org/abs/2612.24663v1",
+      "pdf": "https://arxiv.org/pdf/2612.24663v1",
+      "summary": "We compute the charged-fermion one-loop contribution to coherent elastic photon scattering from a specified point-monopole and spin-dipole source, at one graviton exchange and leading recoil. Interference between helicity-preserving and helicity-flip amplitudes gives a spin-odd circular-response coefficient proportional to the difference between the mass-density and spin-current flip responses. With independent source-stress contacts set to zero, this coefficient vanishes in the one-loop massles…",
+      "authors": [
+        "Claudio Corianò",
+        "Leonardo Torcellini"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.HE",
+        "gr-qc",
+        "hep-th"
+      ],
+      "published": "2026-12-15T15:23:17+00:00"
+    },
+    {
+      "title": "Decomposing the LMC: disc, bar, and evidence for a stellar halo",
+      "url": "https://arxiv.org/abs/2612.24634v1",
+      "pdf": "https://arxiv.org/pdf/2612.24634v1",
+      "summary": "[Abbreviated] The LMC's stellar components are difficult to disentangle using spatial selections alone. $Gaia$ DR4 line-of-sight velocities enable their kinematic separation. We use 3D in-plane velocities to identify the LMC disc and bar and assess whether it hosts a stellar halo. We apply an extreme-deconvolution Gaussian mixture model (XDGMM), accounting for measurement uncertainties, to the in-plane velocities of 205~908 LMC stars. Component probabilities are used to examine spatial and kinem…",
+      "authors": [
+        "Ó. Jiménez-Arranz",
+        "D. Horta"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T15:07:13+00:00"
+    },
+    {
+      "title": "Massive Star Cluster Formation Triggered by Gas Collisions in Low-Metallicity, Strong FUV Environments",
+      "url": "https://arxiv.org/abs/2612.24618v1",
+      "pdf": "https://arxiv.org/pdf/2612.24618v1",
+      "summary": "Recent JWST observations have begun to reveal young massive cluster (YMC) formation sites in the early Universe, yet their formation mechanisms remain poorly understood. We use three-dimensional magnetohydrodynamic simulations to investigate how metallicity and the far-ultraviolet (FUV) radiation field affect our previously proposed YMC formation scenario triggered by fast HI gas collisions. We find that small clumps generated through thermal instability in the post-shock layer grow into larger…",
+      "authors": [
+        "Ryunosuke Maeda",
+        "Kazuyuki Omukai",
+        "Tsuyoshi Inoue",
+        "Woong-Tae Kim"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T15:00:10+00:00"
+    },
+    {
+      "title": "A Virgo Environmental Survey Tracing Ionised Gas Emission (VESTIGE) XXIII. The ram-pressure-stripped tail of the dwarf galaxy IC 3418: A multiwavelength analysis",
+      "url": "https://arxiv.org/abs/2612.24585v1",
+      "pdf": "https://arxiv.org/pdf/2612.24585v1",
+      "summary": "The environment influences galaxy properties, including star formation (SF), metallicity, and morphology, and thus plays a crucial role in galaxy evolution. Ram pressure stripping (RPS) is a key mechanism in dense environments, removing gas from galaxies and forming extended tails rich in multiphase gas. While RPS is known to quench SF in galaxy disks, the stripped material is observed to host in situ SF under particular conditions. This work aims to characterize the stellar population, masses,…",
+      "authors": [
+        "Navyasree Kovakkuni",
+        "Médéric Boquien",
+        "Alessandro Boselli",
+        "Javier Alonso García",
+        "Ming Sun",
+        "Sunil Laudari",
+        "Samuel Boissier",
+        "Patrick Côté"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T14:42:12+00:00"
+    },
+    {
+      "title": "Radio Reconstruction of Inclined Air Showers with Information Field Theory",
+      "url": "https://arxiv.org/abs/2612.24568v1",
+      "pdf": "https://arxiv.org/pdf/2612.24568v1",
+      "summary": "We present a new method for reconstructing inclined extensive air showers from radio measurements based on Information Field Theory. This Bayesian approach is based on a full forward model of air shower radio emission from the main observables (electromagnetic energy, distance to shower maximum, arrival direction) to the electric field. As a semi- parametric model, it includes not only established models of the radio emission, but also accounts for deviations from these parametrisations using Ga…",
+      "authors": [
+        "Simon Strähnz",
+        "Tim Huege",
+        "Vincent Eberle",
+        "Torsten Enßlin",
+        "Philipp Frank",
+        "Anna Nelles",
+        "Karen Terveer"
+      ],
+      "categories": [
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T14:34:57+00:00"
+    },
+    {
+      "title": "Accretion disc evolution during transition from high to low state in dwarf nova V1504 Cyg seen in fast variability observed by Kepler and disc instability simulations",
+      "url": "https://arxiv.org/abs/2612.24513v1",
+      "pdf": "https://arxiv.org/pdf/2612.24513v1",
+      "summary": "We studied the time evolution of the characteristic break frequency fb of the optical fast variability of the dwarf nova V1504 Cyg during transition from outburst to the quiescence. This complements previous work where time evolution of fb was tracked in nova-like system MV Lyr during transition from high to low optical state. Both unique tracks of frequency evolution were possible thanks to high cadence and high quality data with a long time span from Kepler spacecraft. We divided the outburst…",
+      "authors": [
+        "A. Dobrotka",
+        "M. Kimura",
+        "S. Adámek",
+        "J. Magdolen",
+        "H. Negoro"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T14:02:13+00:00"
+    },
+    {
+      "title": "Relativistic tidal properties of realistic anisotropic neutron stars",
+      "url": "https://arxiv.org/abs/2612.24507v1",
+      "pdf": "https://arxiv.org/pdf/2612.24507v1",
+      "summary": "We compute the relativistic tidal Love numbers of anisotropic neutron stars in General Relativity, using a self-consistent perturbation of the radial vector that defines the anisotropy. Its Lagrangian perturbation is determined by the metric perturbations and the fluid displacement, and is restricted to the plane spanned by the fluid four-velocity and the radial vector. We consider the Horvat and Bowers--Liang phenomenological anisotropy models and three equations of state (EOSs) with different…",
+      "authors": [
+        "José F. Rodríguez-Ruiz",
+        "L. M. Becerra",
+        "E. A. Becerra-Vergara",
+        "F. D. Lora-Clavijo"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T13:57:54+00:00"
+    },
+    {
+      "title": "The exceptional properties of the changing-look AGN SDSS J160339.42+142047.7: runaway supermassive black hole, binary, or warped-disk instability?",
+      "url": "https://arxiv.org/abs/2612.24506v1",
+      "pdf": "https://arxiv.org/pdf/2612.24506v1",
+      "summary": "We investigate SDSS J160339.42+142047.7 (J1603) at z = 0.206, a newly identified changing-look AGN that transitioned from type 1 to type 1.9, accompanied by fading of the broad Balmer emission and the optical and mid-infrared continuum. We decomposed the SDSS and DESI spectra and constructed high-minus-low difference spectra to isolate the variable broad-line emission. In the SDSS high state, the blue components of broad H-beta and H-alpha have velocity offsets of -1739 +/- 84 and -1294 +/- 44 k…",
+      "authors": [
+        "Zhu-Heng Yao",
+        "Wei-Jian Guo",
+        "Yuchang Li",
+        "S. Komossa",
+        "Yue-Chang Peng",
+        "Shuo Zhai",
+        "Cheng Cheng",
+        "Antonios Katsianis"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T13:57:31+00:00"
+    },
+    {
+      "title": "Dish Metrology for the HIRAX Radio Interferometer",
+      "url": "https://arxiv.org/abs/2612.24494v1",
+      "pdf": "https://arxiv.org/pdf/2612.24494v1",
+      "summary": "The Hydrogen Intensity and Real-time Analysis eXperiment (HIRAX) is a radio interferometer being built in South Africa that will perform 21 cm intensity mapping. The large-scale structure of the Universe is traced by neutral hydrogen, and its redshifted 21 cm emission is the cosmological signal HIRAX aims to observe. Since foregrounds are several orders of magnitude brighter than this signal, it is crucial to know the primary beams, and hence the dish surfaces, with high precision. We present th…",
+      "authors": [
+        "Jennifer Studer",
+        "Devin Crichton",
+        "Alexandre Refregier",
+        "Julian Adamek",
+        "Keshav Bechoo",
+        "H. Cynthia Chiang",
+        "Chandrachud B. V. Dash",
+        "Dirk I. L. de Villiers"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-15T13:50:42+00:00"
+    },
+    {
+      "title": "The circular velocity, enclosed mass, and dark matter fraction of the LMC",
+      "url": "https://arxiv.org/abs/2612.24486v1",
+      "pdf": "https://arxiv.org/pdf/2612.24486v1",
+      "summary": "Using in-plane velocities for $>200,000$ LMC stars determined from exquisite $\\textit{Gaia}$ DR4 astrometry, we determine the circular velocity profile, enclosed mass, and dark matter fraction within a $7$ kpc de-projected radius. To do so, we fit the density profile of the LMC disc using an exponential profile with a scale radius of $R_d=1.40\\pm0.01$ kpc accounting for the $\\textit{Gaia}$ spatial selection function; we then use this density profile measurement to determine the circular velocity…",
+      "authors": [
+        "Danny Horta",
+        "Óscar Jiménez-Arranz"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T13:42:03+00:00"
+    },
+    {
+      "title": "Induced Cold Anisotropies on CMB Temperature by Cosmic-Web Optical Depth: A New Probe to the Missing Baryon Problem",
+      "url": "https://arxiv.org/abs/2612.24466v1",
+      "pdf": "https://arxiv.org/pdf/2612.24466v1",
+      "summary": "We propose a new physical phenomenon arising from the Thomson scattering of the cosmic microwave background (CMB) photons with the anisotropic and inhomogeneous distribution of cold electrons in the over dense regions in the cosmic web, which can give rise to an excess anisotropy in the CMB. This effect can lead to a frequency-independent anisotropic decrement in the CMB temperature, which traces the spatial distribution of excess cold electrons in the cosmic web, which is otherwise difficult to…",
+      "authors": [
+        "Suvodip Mukherjee",
+        "Harsh Mehta"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "published": "2026-12-15T13:29:59+00:00"
+    },
+    {
+      "title": "Global linear response of thin stellar and gaseous galactic discs",
+      "url": "https://arxiv.org/abs/2612.24418v1",
+      "pdf": "https://arxiv.org/pdf/2612.24418v1",
+      "summary": "We extend the Kalnajs matrix method to compute the global linear response of live razor-thin gaseous and stellar discs embedded in a static dark-matter halo. The method yields a global dispersion relation for the coupled system, recovers published modes of isolated gaseous and stellar discs, and reduces to the local star-gas dispersion relation in the tightly wound, cold limit. We apply it to a Kuzmin-Toomre disc model in a Plummer halo, calculating growth rates and mode structures across a rang…",
+      "authors": [
+        "Kerwann Tep",
+        "Christophe Pichon"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T12:58:07+00:00"
+    },
+    {
+      "title": "Weighing a young pulsar and its Be companion with Gaia DR4, VLBI, and pulsar timing",
+      "url": "https://arxiv.org/abs/2612.24397v1",
+      "pdf": "https://arxiv.org/pdf/2612.24397v1",
+      "summary": "The eccentric gamma-ray binary PSR B1259-63/LS 2883 pairs a young, non-recycled pulsar with a rapidly rotating Be star. Their dynamical masses test models of rotating massive-star atmospheres, binary evolution, and neutron-star birth masses, but pulsar timing and radio astrometry track only the pulsar and leave the mass ratio and individual masses degenerate. We jointly fit Gaia DR4 epoch astrometry of LS 2883 and published VLBI positions of the pulsar, holding the pulsar timing orbit fixed and…",
+      "authors": [
+        "J. Moldón",
+        "M. Ribó",
+        "J. C. A. Miller-Jones",
+        "A. T. Deller",
+        "P. Ramos"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T12:44:47+00:00"
+    },
+    {
+      "title": "The Giant Metrewave Radio Telescope HI 21 cm survey of the Extended Groth Strip",
+      "url": "https://arxiv.org/abs/2612.24353v1",
+      "pdf": "https://arxiv.org/pdf/2612.24353v1",
+      "summary": "We report a 347-hr upgraded Giant Metrewave Radio Telescope (GMRT) survey of the Extended Groth Strip (EGS), covering the frequency range $\\approx970-1370$ MHz in a single pointing centred at $RA=14^h20^m00^s$, $Decn.=52^{\\circ}54'00''$, and aimed at measuring the atomic hydrogen (HI) properties of galaxies at $z\\lesssim0.4$. Our GMRT 1.2~GHz continuum image has an RMS noise of $\\approx2.0μ$Jy~Beam$^{-1}$ at an angular resolution of $\\approx2.5''\\times2.3''$, the deepest current radio image of t…",
+      "authors": [
+        "Apurba Bera",
+        "Nissim Kanekar",
+        "Jayaram N. Chengalur",
+        "Jasjeet S. Bagla"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-15T12:15:36+00:00"
+    },
+    {
+      "title": "Robust evidence for orbital eccentricity in GW200129",
+      "url": "https://arxiv.org/abs/2612.24350v1",
+      "pdf": "https://arxiv.org/pdf/2612.24350v1",
+      "summary": "GW200129 is one of the strongest candidates for a gravitational-wave signal from two black holes on an eccentric orbit. However, a burst of instrumental noise (a glitch) in the LIGO Livingston detector overlaps the signal, and both the evidence for eccentricity and earlier claims of spin precession depend on how it is treated. Using SEOBNRv6EPHM, a waveform model with both eccentricity and spin precession, we test the eccentric interpretation in three complementary ways. First, we analyze the ea…",
+      "authors": [
+        "Lorenzo Pompili",
+        "Nihar Gupte",
+        "Aldo Gamboa",
+        "Rhiannon Udall",
+        "Alessandra Buonanno"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T12:13:35+00:00"
+    },
+    {
+      "title": "Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings",
+      "url": "https://arxiv.org/abs/2612.24344v1",
+      "pdf": "https://arxiv.org/pdf/2612.24344v1",
+      "summary": "Characterizing the physical and chemical structures of protoplanetary discs is fundamental to understanding the processes of planet formation. In particular, the gas surface density is a critical parameter, as it determines the quantitative potential for planet formation and the gas regulates physical and chemical processes within the disc. However, it has been challenging to observationally measure the gas surface densities with conventional methods. We aim to constrain the radial profile of th…",
+      "authors": [
+        "Tomohiro C. Yoshida",
+        "Hideko Nomura",
+        "Sean M. Andrews",
+        "Jaehan Bae",
+        "Marcelo Barraza-Alfaro",
+        "Myriam Benisty",
+        "Alice S. Booth",
+        "Gianni Cataldi"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T12:12:35+00:00"
+    },
+    {
+      "title": "Relative position calibration of the KM3NeT detectors with acoustic data",
+      "url": "https://arxiv.org/abs/2612.24327v1",
+      "pdf": "https://arxiv.org/pdf/2612.24327v1",
+      "summary": "The KM3NeT water Cherenkov neutrino detectors ORCA and ARCA, located at the bottom of the Mediterranean Sea, consist of vertical detection units anchored to the seabed. Together these units support thousands of optical modules. Nanosecond precision on the photon arrival times is required to accurately reconstruct the direction of neutrino events. Since the flexible detection units move under the influence of the sea currents, the relative position of the optical modules must be continually calib…",
+      "authors": [
+        "The KM3NeT Collaboration",
+        "O. Adriani",
+        "A. Albert",
+        "A. R. Alhebsi",
+        "S. Alshalloudi",
+        "F. Ameli",
+        "F. Andersen",
+        "M. Andre"
+      ],
+      "categories": [
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T12:05:50+00:00"
+    },
+    {
+      "title": "Ghosts of the Minispiral: modeling the hidden isolated black holes in the Galactic Center with MHD simulations",
+      "url": "https://arxiv.org/abs/2612.24273v1",
+      "pdf": "https://arxiv.org/pdf/2612.24273v1",
+      "summary": "The Milky Way's nuclear star cluster probably hosts $\\sim10^4$ stellar-mass black holes (SBHs). ELT/MICADO could detect them in the near-infrared if they accrete enough gas, most likely while crossing the minispiral, dense ionized streamers in the central parsec. A companion study estimated their Bondi-Hoyle-Lyttleton accretion rate with outflow losses calibrated on hot, adiabatic flows. In the minispiral, however, cooling is expected to be efficient. We model their accretion including radiative…",
+      "authors": [
+        "Matúš Labaj",
+        "Sebastiano D. von Fellenberg",
+        "Sean M. Ressler",
+        "Bart Ripperda",
+        "Michal Zajaček",
+        "Aretaios Lalakos"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T11:31:27+00:00"
+    },
+    {
+      "title": "Family-archive differential evolution for two-impulse Earth-Moon transfers in the bicircular four-body",
+      "url": "https://arxiv.org/abs/2612.24227v1",
+      "pdf": "https://arxiv.org/pdf/2612.24227v1",
+      "summary": "In the planar bicircular restricted four-body problem, two-impulse Earth-Moon transfers exhibit multiple dynamical families. Conventional differential evolution (DE) often converges prematurely to locally optimal families. We propose FADE (Family-Archive Differential Evolution), combining an archive indexed by flight time and departure angle, an adaptive DE with seven strategies, a geometry-based sample pool, and population renewal episodes that preserve the archive. The arrival condition is sat…",
+      "authors": [
+        "Gabriel A. Caritá",
+        "Safwan Aljbaae",
+        "Letícia C. S. de Souza",
+        "Antonio F. B. A. Prado"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "math.OC",
+        "physics.space-ph"
+      ],
+      "published": "2026-12-15T11:03:07+00:00"
+    },
+    {
+      "title": "Wave Scattering across Sharp Stratification Transitions: I. Vertical Magnetic Fields",
+      "url": "https://arxiv.org/abs/2612.24211v1",
+      "pdf": "https://arxiv.org/pdf/2612.24211v1",
+      "summary": "Internal waves provide a powerful probe of stellar interiors and internal magnetic fields, but magnetic mode conversion can substantially modify observable oscillation amplitudes. Previous studies of conversion between magnetogravity waves (MGWs) and slow magnetosonic (SM) waves have largely focused on smoothly varying stratifications. Here we investigate wave scattering across buoyancy-frequency transitions whose thickness is comparable to or smaller than the vertical wavelength using a local m…",
+      "authors": [
+        "Yinglu Peng",
+        "Bo-Qing Wu",
+        "Qianyao Zhu",
+        "Cong Yu",
+        "Tao Cai"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T10:47:50+00:00"
+    },
+    {
+      "title": "Survival and disruption of close white dwarf binaries in encounters with intermediate-mass black holes",
+      "url": "https://arxiv.org/abs/2612.24189v1",
+      "pdf": "https://arxiv.org/pdf/2612.24189v1",
+      "summary": "When a close binary of compact stars encounters a black hole, the tidal field that separates it through the Hills mechanism can also disrupt the stars and drive them into collision. Here we study such encounters between a non-spinning intermediate mass black hole and a close, circular, identical white dwarf binary whose centre of mass follows bound, parabolic or hyperbolic orbits, chosen to straddle the critical eccentricities that separate bound from unbound tidal debris. In the point particle…",
+      "authors": [
+        "Aryabrat Mahapatra",
+        "Tapobrata Sarkar"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T10:38:22+00:00"
+    },
+    {
+      "title": "Open Data from LIGO, Virgo, and KAGRA through the End of the Fourth Observing Run",
+      "url": "https://arxiv.org/abs/2612.24172v1",
+      "pdf": "https://arxiv.org/pdf/2612.24172v1",
+      "summary": "This paper describes open data from the LIGO, Virgo, KAGRA, and GEO 600 network of gravitational-wave observatories. Data and analysis results are made publicly available through the Gravitational Wave Open Science Center (GWOSC) with a focus on the addition of data from the third part of the fourth observing run (O4c) collected from 28 January 2025 to 18 November 2025. The public data includes calibrated strain time series from LIGO and Virgo detectors, as well as LIGO data from additional chan…",
+      "authors": [
+        "The LIGO Scientific Collaboration",
+        "the Virgo Collaboration",
+        "the KAGRA Collaboration"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T10:26:19+00:00"
+    },
+    {
+      "title": "Recovering complex non-parametric line-of-sight velocity distributions with Bayes-LOSVD: The FCC 47 nuclear star cluster",
+      "url": "https://arxiv.org/abs/2612.24141v1",
+      "pdf": "https://arxiv.org/pdf/2612.24141v1",
+      "summary": "The full line-of-sight velocity distribution (LOSVD) of stars in galaxies contains information about orbital structure beyond that captured by low-order kinematic moments, but non-parametric LOSVD recovery is sensitive to observational characteristics and modelling choices. We tested the reliability of non-parametric LOSVD recovery in the nucleus of FCC 47 (NGC 1336) and its kinematically decoupled nuclear star cluster (NSC) using a new implementation of Bayes-LOSVD in which the LOSVD is regular…",
+      "authors": [
+        "J. Lamprecht",
+        "J. Falcón-Barroso",
+        "T. Jerabkova",
+        "P. Jethwa",
+        "K. Fahrion",
+        "M. Lyubenova",
+        "M. Martig"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T10:05:22+00:00"
+    },
+    {
+      "title": "Compositional mapping of Saturn's mid-sized icy moon Dione",
+      "url": "https://arxiv.org/abs/2612.24125v1",
+      "pdf": "https://arxiv.org/pdf/2612.24125v1",
+      "summary": "Saturn's icy moons are characterised by icy surfaces affected by endogenous activity and exogenous processes, such as cratering events, UV irradiation, accumulation of E-ring particles, and weathering from the interaction with solar wind particles, interplanetary dust, and energetic particles trapped in Saturn's magnetosphere. The agents darkening the surfaces of Saturn's icy moons are possibly the same over the whole Saturn system, yet there is no consensus to date on what these darkening agent…",
+      "authors": [
+        "Marjorie Galinier",
+        "Mauro Ciarniello",
+        "Gianrico Filacchione",
+        "Andrea Raponi",
+        "Valentina Galluzzi",
+        "Emiliano d'Aversa",
+        "Beatrice Gorga"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-15T09:53:57+00:00"
+    },
+    {
+      "title": "A phase reversal in the coronal brightness--magnetic field relation: topological confinement and the steady solar corona",
+      "url": "https://arxiv.org/abs/2612.24113v1",
+      "pdf": "https://arxiv.org/pdf/2612.24113v1",
+      "summary": "The solar corona is often discussed in terms of a flux - luminosity relation in which brighter emission accompanies stronger magnetic flux when averaged over active regions. Here we report a complementary observational signature from 14 years of synoptic 171 imaging from the Solar Dynamics Observatory: the correlation between coronal intensity and the solar cycle reverses sign across a well - defined intensity threshold, being negative for the weaker emission and positive for the stronger emissi…",
+      "authors": [
+        "W. Q. Chen",
+        "K. J. Li",
+        "J. C. Xu"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T09:48:10+00:00"
+    },
+    {
+      "title": "Angular momentum across the baryonic and dark matter components of SIMBA galaxies from z=0 to z=2",
+      "url": "https://arxiv.org/abs/2612.24097v1",
+      "pdf": "https://arxiv.org/pdf/2612.24097v1",
+      "summary": "The SIMBA cosmological hydrodynamical simulation is used to investigate the specific angular-momentum-mass relations of the stellar, total-gas, HI, and dark matter components of galaxies and haloes from z=0 to z=2. Particle-based angular momenta are measured within component-dependent apertures, and the analysis is restricted to well-centred systems for which the centre-of-mass and peak-density positions are closely aligned. Both gas measurements use the dense gas elements assigned to galaxies,…",
+      "authors": [
+        "E. Elson"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-15T09:39:13+00:00"
+    },
+    {
+      "title": "The future of the Local Group in a cosmological context",
+      "url": "https://arxiv.org/abs/2612.24092v1",
+      "pdf": "https://arxiv.org/pdf/2612.24092v1",
+      "summary": "Predicting the future evolution of the Local Group, and the possible merger of the Milky Way and the Andromeda Galaxy, requires calculations based on the present-day state of the galaxy group. Several recent studies have examined the effects of the known uncertainties in the observables, including the masses, positions, and velocities of the Local Group's most massive galaxies. However, models designed to sample observational uncertainties still make several simplifying assumptions, ignoring the…",
+      "authors": [
+        "Jenni Häkkinen",
+        "Till Sawala",
+        "Gábor Rácz",
+        "Maria Kolesnikova",
+        "Peter H. Johansson",
+        "Alexander Rawlings"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T09:35:24+00:00"
+    },
+    {
+      "title": "Globular Clusters in the Times of the JWST. III. NIRISS data plus omega Centauri: new insights into stellar populations",
+      "url": "https://arxiv.org/abs/2612.24079v1",
+      "pdf": "https://arxiv.org/pdf/2612.24079v1",
+      "summary": "Globular clusters (GCs) are complex systems whose stellar populations trace their formation and evolution. Studying their properties across stellar masses sheds light on the physical processes shaping them. We present new observations of six Galactic GCs (NGC 288, NGC 1851, NGC 2808, NGC 6553, NGC 6656, and NGC 6723) obtained with the Near Infrared Imager and Slitless Spectrograph (NIRISS) aboard the James Webb Space Telescope (JWST) as part of the JWST GCs survey GO-8960, combined with archival…",
+      "authors": [
+        "V. Altomonte",
+        "A. P. Milone",
+        "P. Benotto",
+        "A. F. Marino",
+        "G. Cordoni",
+        "M. V. Legnardi",
+        "E. Dondoglio",
+        "F. Muratore"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T09:26:58+00:00"
+    },
+    {
+      "title": "A Multiwavelength View of Clustered Massive Star Formation in RAFGL2591",
+      "url": "https://arxiv.org/abs/2612.24002v1",
+      "pdf": "https://arxiv.org/pdf/2612.24002v1",
+      "summary": "We present a multiwavelength study of the massive star-forming region RAFGL2591 by utilizing GMRT low frequency radio continuum observations with archival VLA, UKIRT, and Herschel data. RAFGL2591 hosts a cluster of young HII regions (VLA 1-5), and the deeply embedded massive protostar VLA 3 drives an extended east-west protostellar jet. We use the GMRT 1280 MHz radio observations to characterize the physical properties of the associated HII regions and compare the derived properties with those r…",
+      "authors": [
+        "A. G. Cheriyan",
+        "S. Vig",
+        "Arun Seshadri"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T08:32:07+00:00"
+    },
+    {
+      "title": "The Magnetic Evolution of Pre-Main-Sequence Stars from 1 Myr to the Main Sequence: Empirical Trends in Field Strength, Structure, and Rotation",
+      "url": "https://arxiv.org/abs/2612.23974v1",
+      "pdf": "https://arxiv.org/pdf/2612.23974v1",
+      "summary": "We present the largest homogeneous sample of surface magnetic field measurements to date, derived from high-resolution IGRINS H- and K-band spectra and magnetized radiative-transfer models. Our sample contains 933 stars, 499 of them young stars and 409 main-sequence field dwarfs, spanning 0.1-1.3 $M_\\odot$ and evolutionary stages from ~1 Myr to the zero-age main sequence. By combining the measured magnetic fields with stellar masses, ages, rotation periods, and convective turnover times, we trac…",
+      "authors": [
+        "Facundo Pérez Paolino",
+        "Lynne A. Hillenbrand",
+        "Jeffrey S. Bary",
+        "Matthew K. Browning",
+        "Erica Sawczynec"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T08:08:50+00:00"
+    },
+    {
+      "title": "Is the Simplest Hierarchical Scenario Sufficient? A Test with GWTC-5.0",
+      "url": "https://arxiv.org/abs/2612.23941v1",
+      "pdf": "https://arxiv.org/pdf/2612.23941v1",
+      "summary": "Recent studies have increasingly revealed that the binary black hole (BBH) population comprises subpopulations with distinct spin properties, with hierarchical mergers invoked to explain rapidly spinning black holes. The simplest hierarchical scenario is the canonical $(2+1)$G channel, in which a second-generation (2G) remnant---predicted to have spin $χ\\sim0.7$ with small scatter and mass ratio $q\\sim0.5$---merges with a first-generation (1G) companion. Using GWTC-5.0, we construct joint mass-s…",
+      "authors": [
+        "Yuan-Zhu Wang",
+        "Yin-Jie Li",
+        "Wenyu Xin",
+        "Ying Qin",
+        "Jorick S. Vink"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T07:42:42+00:00"
+    },
+    {
+      "title": "Sunward Cosmic-Ray Excess in the Hours Before ICME-Associated Disturbances Reach Earth",
+      "url": "https://arxiv.org/abs/2612.23829v1",
+      "pdf": "https://arxiv.org/pdf/2612.23829v1",
+      "summary": "Ground-based muon telescopes recorded a shift in cosmic-ray arrival directions toward the Sun in the six hours before disturbances associated with interplanetary coronal mass ejections reached Earth. Across 140 isolated arrivals in 2006-2025, normalized count-rate residuals averaged 0.050 percentage points higher in the sunward sector and 0.034 percentage points lower in the transverse sector than during quiet periods matched by universal time. The resulting mean sunward excess was 0.084 percent…",
+      "authors": [
+        "Zongyuan Ge",
+        "Jundong Zhong",
+        "Haoyang Li",
+        "Wei Zhou",
+        "Zhao-Ming Wang"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "physics.space-ph"
+      ],
+      "published": "2026-12-15T06:18:45+00:00"
+    },
+    {
+      "title": "Charge-Dependent Cosmic-Ray Injection at the Knee: Constraints from LHAASO",
+      "url": "https://arxiv.org/abs/2612.23772v1",
+      "pdf": "https://arxiv.org/pdf/2612.23772v1",
+      "summary": "Diffusive shock acceleration predicts identical injection indices for all nuclei at a given rigidity, yet the element-resolved spectra from 10 GeV/n to 10 TeV/n, inverted through a propagation model, yield indices that increase approximately linearly with charge: (4.6 +/- 0.9) x 10^-3 from AMS-02 and (2.8 +/- 0.5) x 10^-3 from DAMPE. Above about 10 TeV/n no element-resolved data exist, leaving open whether the dependence persists into the knee. Using the LHAASO proton, helium and all-particle sp…",
+      "authors": [
+        "Xu-Lin Dong",
+        "Pei-Pei Zhang",
+        "Qi-Ling Chen",
+        "Shu-Wang Cui",
+        "Yi-Qing Guo"
+      ],
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T05:34:41+00:00"
+    },
+    {
+      "title": "Astrometric Analysis of Observations of Near-Earth Asteroid 2025~FA22 During its Earth Close Approach",
+      "url": "https://arxiv.org/abs/2612.23675v1",
+      "pdf": "https://arxiv.org/pdf/2612.23675v1",
+      "summary": "This paper presents the results of an astrometric analysis of observations of the Apollo-group near-Earth asteroid 2025 FA22 during its close approach to Earth in September 2025. As part of the 7th IAWN campaign, the authors obtained 139 own topocentric astrometric positions of the asteroid from observations carried out at four sites: Mykolaiv Astronomical Observatory (code 089), Kyiv Comet Station (585), and Shanghai Astronomical Observatory (SHAO) stations in Chile (X08) and Lishan (O85). The…",
+      "authors": [
+        "Nadiia Maigurova",
+        "Anton Pomazan",
+        "I. Kulyk",
+        "L. Bondarchuk",
+        "Yu. Protsyuk",
+        "Ya. Romanyuk"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-15T03:57:29+00:00"
+    },
+    {
+      "title": "The difficulty of collisional compression of dust aggregates: An energetic view based on compaction work",
+      "url": "https://arxiv.org/abs/2612.23618v1",
+      "pdf": "https://arxiv.org/pdf/2612.23618v1",
+      "summary": "Dust aggregates are expected to become highly porous during the initial hit-and-stick growth phase, but the collisional pathway from fluffy to moderately compact aggregates remains unclear. We investigate whether collisional compression can produce moderately compact aggregates by introducing an energetic framework based on compaction work, the work required to compress an aggregate from one filling factor to another against its compressive strength, which is dissipated rather than stored. We pa…",
+      "authors": [
+        "Akimasa Kataoka",
+        "Misako Tatsuuma",
+        "Taichi K. Watanabe",
+        "Naoya Kitade",
+        "Takahiro Ueda",
+        "Yukihiko Hasegawa",
+        "Koji Wada",
+        "Hidekazu Tanaka"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T02:51:18+00:00"
+    },
+    {
+      "title": "Measuring the Hubble Constant with FRB--Galaxy Angular Cross-Correlations and Application to the Second CHIME/FRB Catalog",
+      "url": "https://arxiv.org/abs/2612.23571v1",
+      "pdf": "https://arxiv.org/pdf/2612.23571v1",
+      "summary": "The Hubble constant ($H_0$) remains one of the most fundamental yet debated parameters in modern cosmology. While fast radio bursts (FRBs) have emerged as powerful probes for cosmology, their utility has been limited by the small sample with identified host galaxies. In this Letter, we present a novel method to estimate $H_0$ using FRBs without identified host galaxies. These FRBs are more numerous than those with identified hosts. By evaluating the positional angular cross-correlation between d…",
+      "authors": [
+        "Tomoki Wada",
+        "Tetsuya Hashimoto",
+        "Shotaro Yamasaki",
+        "Tomotsugu Goto"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T01:58:28+00:00"
+    },
+    {
+      "title": "No Evidence for Kick-Induced Spin in the Observed Pulsar Population",
+      "url": "https://arxiv.org/abs/2612.23570v1",
+      "pdf": "https://arxiv.org/pdf/2612.23570v1",
+      "summary": "Quantifying the physical relation between pulsar spin and natal kick is important for understanding asymmetries in core-collapse supernovae. We develop a stochastic natal-kick model in which the contributions to pulsar spin and velocity accumulate through multiple independent impulses rather than a single off-center kick. Using a Bayesian population-synthesis analysis, we model the joint distribution of observed periods and transverse velocities for 77 isolated pulsars with high-precision parall…",
+      "authors": [
+        "Zheng Li",
+        "Zhi-Qiang You",
+        "Xiaojin Liu",
+        "Xing-Jiang Zhu"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-15T01:57:58+00:00"
+    },
+    {
+      "title": "GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run",
+      "url": "https://arxiv.org/abs/2612.23563v1",
+      "pdf": "https://arxiv.org/pdf/2612.23563v1",
+      "summary": "Version 6.0 of the Gravitational-Wave Transient Catalog (GWTC-6.0) adds new candidates detected by the LIGO-Virgo-KAGRA network of observatories through the third (and final) part of the fourth observing run (O4c: 2025 January 28 17:00:00 to 2025 November 18 16:00:00 UTC). We find 100 compact binary coalescence candidates that are identified by at least one of our search algorithms with a probability of astrophysical origin $ p_\\mathrm{astro} \\ge 0.5 $ and that are not vetoed during event valida…",
+      "authors": [
+        "The LIGO Scientific Collaboration",
+        "the Virgo Collaboration",
+        "the KAGRA Collaboration",
+        "additional authors"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T01:54:18+00:00"
+    },
+    {
+      "title": "Magnetic Energy Conversion during Turbulent Reconnection in the Earth's Magnetotail",
+      "url": "https://arxiv.org/abs/2612.23531v1",
+      "pdf": "https://arxiv.org/pdf/2612.23531v1",
+      "summary": "Mechanisms for the release of magnetic energy are explored with Magnetospheric Multiscale (\\textit{MMS}) mission data taken during turbulent reconnection in the Earth's magnetotail and the results contrasted with data taken during periods of magnetosheath turbulence. Magnetic energy conversion can be decomposed into contributions from parallel electric fields, compressions or expansions, and magnetic tension. A key energization channel is field-line contraction, whose guiding-center proxy, Fermi…",
+      "authors": [
+        "Yanwen Wang",
+        "M. Swisdak",
+        "J. F. Drake",
+        "Michael A. Shay",
+        "Alexandros Chasapis",
+        "Giulia Cozzani"
+      ],
+      "categories": [
+        "physics.space-ph"
+      ],
+      "published": "2026-12-15T01:20:21+00:00"
+    },
+    {
+      "title": "A novel six-dimensional micro-vibration measurement platform calibrated by transfer learning DNN",
+      "url": "https://arxiv.org/abs/2612.23529v1",
+      "pdf": "https://arxiv.org/pdf/2612.23529v1",
+      "summary": "In this paper, we developed a micro-vibration measurement platform using five piezoelectric sensors. Compared to the traditional four-sensor measurement configuration, this design offers enhanced stiffness and expands the measurable frequency bandwidth. Through finite element analysis and optimized design, we determined the structural parameters of the platform and maximized its fundamental frequency. Additionally, a novel transfer learning algorithm was implemented for dynamic calibration. With…",
+      "authors": [
+        "Haodong Cui",
+        "Mingming Xu",
+        "Jiangpei Dou"
+      ],
+      "categories": [
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T01:17:34+00:00"
+    },
+    {
+      "title": "A Set of Coherent Variability Metrics to Distinguish Accretion Flow Properties from Synthetic Images of Black Holes",
+      "url": "https://arxiv.org/abs/2612.23504v1",
+      "pdf": "https://arxiv.org/pdf/2612.23504v1",
+      "summary": "The structural variability of gas in event horizon-scale movies of black holes contains information about the mechanisms of accretion, plasma physics, and jet launching. In this work we construct two measurements of the coherent variability of black hole accretion flows as relevant for the source M87*: a correlation timescale and an image-averaged rotation rate. We find that these measurements depend on both a chosen averaging timescale and on the image resolution and thus focus on the variabili…",
+      "authors": [
+        "Boris Georgiev",
+        "Avery E. Broderick",
+        "George N. Wong",
+        "Paul Tiede",
+        "Hung-Yi Pu",
+        "Charles F. Gammie",
+        "Nicholas S. Conroy",
+        "Luis Lehner"
+      ],
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-15T00:46:22+00:00"
+    },
+    {
+      "title": "Expedited growth of intermediate-mass black holes fed by repeated tidal disruption of stars",
+      "url": "https://arxiv.org/abs/2612.23485v1",
+      "pdf": "https://arxiv.org/pdf/2612.23485v1",
+      "summary": "Intermediate-mass black holes (IMBHs) at high redshift are candidate ``seeds'' of supermassive black holes (SMBHs). Dense globular clusters can be the environment for IMBH formation, where runaway stellar and black hole collisions may ultimately produce a central IMBH. We investigate how efficiently such an IMBH can grow through repeated tidal disruption events (TDEs), and how this growth is affected by a gaseous envelope built up from the debris of disrupted stars. We perform loss-cone calculat…",
+      "authors": [
+        "Yanlong Shi"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15T00:14:52+00:00"
+    },
+    {
+      "title": "pySeisNN - A computational framework for numerical modeling of Newtonian noise in layered media for surface and underground gravitational-wave detectors",
+      "url": "https://arxiv.org/abs/2612.23472v1",
+      "pdf": "https://arxiv.org/pdf/2612.23472v1",
+      "summary": "Seismic Newtonian noise, caused by gravitational coupling between seismic density perturbations and interferometer test masses is expected to limit the low-frequency sensitivity of third-generation gravitational-wave detectors such as the Einstein Telescope. Analytical predictions typically rely on homogeneous full-space or half-space approximations and idealized seismic wavefields, limiting their applicability to realistic, stratified geophysical environments. We present pySeisNN, a numerical f…",
+      "authors": [
+        "Soumen Koley",
+        "Hadrien Michel",
+        "Frederic Nguyen",
+        "Maxime Fays"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15T00:01:32+00:00"
+    },
+    {
+      "title": "Nonlinear Scales in Luminal Horndeski II: Introducing PyREFT",
+      "url": "https://arxiv.org/abs/2612.23424v1",
+      "pdf": "https://arxiv.org/pdf/2612.23424v1",
+      "summary": "Precision tests of gravity with large-scale structure require accurate predictions for the nonlinear matter power spectrum beyond $Λ$CDM. We present PyREFT, a Python implementation of the halo-model reaction framework, which combines spherical collapse and the halo model with one-loop perturbation theory. The reaction calculation is decoupled from its inputs: the background, linear perturbations, and linear power spectrum can be computed internally for benchmark models or supplied externally (e.…",
+      "authors": [
+        "Dani de Boe",
+        "Stan Verhoeve",
+        "Alessandra Silvestri"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.IM",
+        "gr-qc"
+      ],
+      "published": "2026-12-14T23:04:52+00:00"
+    },
+    {
+      "title": "Atmospheric Thermal Structure and Chemistry of the Auroral Ultracool Dwarf LSR J1835+3259 II: Time-Resolved Retrievals with JWST/NIRISS-SOSS",
+      "url": "https://arxiv.org/abs/2612.23402v1",
+      "pdf": "https://arxiv.org/pdf/2612.23402v1",
+      "summary": "We present a time-resolved atmospheric retrieval analysis of the auroral brown dwarf LSR J1835+3259 using JWST/NIRISS-SOSS spectroscopy. Extending previous studies that focused only on the extrema spectra, we perform time-resolved retrievals on the full time-series dataset with Tempawral to investigate the origin of rotational variability. Our results show that the variability is best explained by a combination of potentially auroral processes in the upper atmosphere and cloud dynamics at depth.…",
+      "authors": [
+        "Fei Wang",
+        "Ben Burningham",
+        "Stuart Littlefair",
+        "Eleanor Pike",
+        "J. Sebastian Pineda"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14T22:37:28+00:00"
+    },
+    {
+      "title": "Atmospheric Thermal Structure and Chemistry of the Auroral Ultracool Dwarf LSR J1835+3259 I: Extreme-State Retrievals with JWST/NIRISS-SOSS",
+      "url": "https://arxiv.org/abs/2612.23401v1",
+      "pdf": "https://arxiv.org/pdf/2612.23401v1",
+      "summary": "Auroral processes have been proposed to drive optical and infrared variability in ultracool dwarfs through atmospheric heating and potentially enhanced H$^{-}$ abundances. To investigate this hypothesis, we performed atmospheric retrievals on spectra corresponding to the maximum and minimum brightness near 1 $μ$m of the auroral ultracool dwarf LSR J1835+3259, selected from JWST/NIRISS-SOSS time-series observations. The retrievals favour an upper atmosphere approximately 300 K warmer than predict…",
+      "authors": [
+        "Fei Wang",
+        "Ben Burningham",
+        "Stuart Littlefair",
+        "Eleanor Pike",
+        "J. Sebastian Pineda"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14T22:37:00+00:00"
+    },
+    {
+      "title": "Theory of radial heating and migration",
+      "url": "https://arxiv.org/abs/2612.23376v1",
+      "pdf": "https://arxiv.org/pdf/2612.23376v1",
+      "summary": "Gravitational perturbations cause stars in galactic discs to change their orbits over Gyr timescales, driving radial heating and migration. This 'radial transport' has been measured in the Milky Way, but there exists no unified theoretical framework with which to interpret the data. Here, we present a kinetic theory of stochastically-driven radial transport in thin galactic discs. We show that the perturbations driving the transport fall into three dynamical regimes according to their coherence…",
+      "authors": [
+        "Chris Hamilton",
+        "Shaunak Modak",
+        "Mila Winter-Granic"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T22:09:34+00:00"
+    },
+    {
+      "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
+      "url": "https://arxiv.org/abs/2612.23327v1",
+      "pdf": "https://arxiv.org/pdf/2612.23327v1",
+      "summary": "The Vera C. Rubin Observatory can build a census of tens of thousands of transiting planets across the Milky Way disk, along lines of sight that Kepler never observed. We propose a dedicated, staged survey that does this, beginning when the ten-year LSST ends in 2036. Phase 1 observes 184 of 360 candidate Galactic-plane fields (3,600 deg$^2$) in five seasons, each in one 30-night campaign at a 6-minute cadence, with 90% of the telescope time. Phase 2, a later decision, completes all 360 fields i…",
+      "authors": [
+        "Suber Corley",
+        "Claudio Cáceres",
+        "Bolivia Cuevas-Otahola",
+        "Eric D. Feigelson",
+        "Matthew D. Garrod",
+        "Andjelka B. Kovačević",
+        "Nigel J. Mason",
+        "Nitya Pandey"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14T21:08:46+00:00"
+    },
+    {
+      "title": "Jet--ISM interaction regulating the life cycle of the young and restarted radio AGN OQ 208",
+      "url": "https://arxiv.org/abs/2612.23303v1",
+      "pdf": "https://arxiv.org/pdf/2612.23303v1",
+      "summary": "We present global VLBI HI absorption observations of OQ 208, one of the youngest radio sources (~250 yr) and a compact symmetric object. Earlier observations of this source with a low spatial resolution made with the WSRT detected HI absorption, including a broad blueshifted component likely associated with an outflow. With our VLBI observations, we detect HI only against the weaker western radio lobe, only ~6 pc in size. The absorption line is broad -- total width of about 700 km/s, spanning sy…",
+      "authors": [
+        "Suma Murthy",
+        "Raffaella Morganti",
+        "Tom Oosterloo",
+        "Zsolt Paragi",
+        "Monica Orienti",
+        "Robert Schulz",
+        "Tim Shimwell",
+        "Henrik W. Edler"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T20:45:09+00:00"
+    },
+    {
+      "title": "EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1",
+      "url": "https://arxiv.org/abs/2612.23291v1",
+      "pdf": "https://arxiv.org/pdf/2612.23291v1",
+      "summary": "Westerlund 1 is one of the most studied supermassive star clusters in the Milky Way. Because of its location in the Galactic plane, it suffers from high and patchy extinction, which must be characterized to constrain its fundamental parameters. In this paper, the tenth of the Extended Westerlund 1 and 2 Open Clusters Survey (EWOCS) series, we present JWST/NIRCam narrowband observations of Westerlund 1 to characterize the 3D distribution of the interstellar medium along the line of sight. From th…",
+      "authors": [
+        "V. Cusimano",
+        "M. G. Guarcello",
+        "V. Almendros-Abad",
+        "A. Ginsburg",
+        "C. Argiroffi",
+        "M. Andersen",
+        "A. Bayo",
+        "R. Bonito"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14T20:32:34+00:00"
+    },
+    {
+      "title": "Skyfire: An Extreme Balmer-break Little Red Dot at $z = 3.72$ with Dense-gas Absorption and Near-infrared Dust Emission",
+      "url": "https://arxiv.org/abs/2612.23282v1",
+      "pdf": "https://arxiv.org/pdf/2612.23282v1",
+      "summary": "We present a panchromatic JWST study of the Red Cliff, a little red dot (LRD) at $z_{\\mathrm{spec}} = 3.721$ in the CEERS field, using HST and JWST/NIRCam and MIRI photometry (rest-frame 0.1-4.5 $μ$m) and JWST/NIRSpec G235M and G395M spectroscopy (0.37-1.1 $μ$m). Its photometry shows a strong Balmer break characterized by $f_{ν,\\mathrm{F200W}}/f_{ν,\\mathrm{F150W}} = 5.09 \\pm 0.73$, and a rest-frame NIR excess detected by MIRI. We model the spectral energy distribution with a nearly flat UV compo…",
+      "authors": [
+        "Jingsong Guo",
+        "Kohei Inayoshi",
+        "Masafusa Onoue",
+        "Dale D. Kocevski",
+        "Seiji Fujimoto",
+        "Anthony J. Taylor",
+        "Steven L. Finkelstein",
+        "Allison Kirkpatrick"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T20:18:06+00:00"
+    },
+    {
+      "title": "Survival of Small Carbonaceous Dust Created by WR 140",
+      "url": "https://arxiv.org/abs/2612.23269v1",
+      "pdf": "https://arxiv.org/pdf/2612.23269v1",
+      "summary": "Carbon-rich Wolf-Rayet binaries with O-type companions are key producers of carbonaceous dust. The Wolf-Rayet binary WR 140 is a principal example of such a system; it produces dust from colliding winds periodically every 7.93 yr. Using JWST MIRI images, {we studied the dust color temperature of circumstellar dust around WR 140 and measured a shallow radial temperature profile $\\propto r^{-0.15}$ inconsistent with dust in radiative equilibrium with the stellar radiation field, $\\propto r^{-0.4}$…",
+      "authors": [
+        "Emma P. Lieb",
+        "Ryan M. Lau",
+        "Jennifer L. Hoffman",
+        "Takashi Onaka",
+        "Peredur M. Williams",
+        "Yinuo Han",
+        "Kotomi Taniguchi",
+        "Andreas A. C. Sander"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T20:09:05+00:00"
+    },
+    {
+      "title": "A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity",
+      "url": "https://arxiv.org/abs/2612.23264v1",
+      "pdf": "https://arxiv.org/pdf/2612.23264v1",
+      "summary": "Repeating fast radio bursts show aftershock-like timing, but whether larger bursts trigger more successors, as larger earthquakes do, is poorly constrained. Using 17,025 burst entries from four sources observed with FAST, we count successors beyond the sub-second scale of single bursts and find no energy dependence, with a productivity exponent $a_{\\mathrm{eff}}=-0.030\\pm0.030$. Earthquake-like sequences, forward modeled through a stochastic conversion of quake energy to radio energy and a detec…",
+      "authors": [
+        "Yoshiyuki Inoue",
+        "Shotaro Yamasaki",
+        "Takahiro Hatano"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "cond-mat.stat-mech",
+        "physics.geo-ph"
+      ],
+      "published": "2026-12-14T20:04:33+00:00"
+    },
+    {
+      "title": "A necessary and sufficient criterion for live-point independence in MCMC-based nested sampling",
+      "url": "https://arxiv.org/abs/2612.23250v1",
+      "pdf": "https://arxiv.org/pdf/2612.23250v1",
+      "summary": "Nested sampling is widely used in astrophysics, and many implementations generate each new live point by running a short Markov chain from an existing live point. Reliable inference requires that the live points remain independent draws from the constrained prior, which requires each new point to be independent of its start point. Existing diagnostics can detect failures but cannot confirm success. For example, the likelihood insertion index test of Fowlie (2020) can pass if the new point is a s…",
+      "authors": [
+        "Colm Talbot",
+        "Metha Prathaban"
+      ],
+      "categories": [
+        "stat.ME",
+        "astro-ph.IM",
+        "physics.data-an"
+      ],
+      "published": "2026-12-14T19:44:58+00:00"
+    },
+    {
+      "title": "Biases in the Separation of the Stochastic Gravitational-Wave Components at LISA: Source Resolvability Makes the Templates Interdependent",
+      "url": "https://arxiv.org/abs/2612.23246v1",
+      "pdf": "https://arxiv.org/pdf/2612.23246v1",
+      "summary": "We identify a source of bias in the separation of the stochastic gravitational-wave components at LISA. Current approaches separate the stochastic gravitational-wave components using flexible, parametric templates that accurately model the overall signal caused by the unresolved binaries of \\emph{each} astrophysical population. However, each template is derived for one source class at a time (e.g., Galactic binaries or extreme mass-ratio inspirals), with the instrumental noise as the only other…",
+      "authors": [
+        "Marco Finetti",
+        "Nikolaos Karnesis",
+        "Germano Nardini"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "gr-qc"
+      ],
+      "published": "2026-12-14T19:41:05+00:00"
+    },
+    {
+      "title": "JADES: Influence of Environmental Overdensity on Variations from the Star-Forming Main-Sequence between 1<z<8",
+      "url": "https://arxiv.org/abs/2612.23236v1",
+      "pdf": "https://arxiv.org/pdf/2612.23236v1",
+      "summary": "We analyze the impact of local galaxy environment on variations from the star-forming main-sequence (SFMS) between 1 10^{10} M_\\odot$) and lowest redshifts (1<z<1.5) in our sample show heightened signatures of suppressed star-formation than their field counterparts over the past ~300Myr of star-formation. We find moderate indications that these environmental influences persist out to z~5, with galaxies lying below the SFMS exhibiting a significant (p<0.05) bias to high overdensity relative to th…",
+      "authors": [
+        "Petra Mengistu",
+        "Brant Robertson",
+        "Qiao Duan",
+        "Courtney Carreira",
+        "Anavi Uppal",
+        "David Puskas",
+        "Benjamin D. Johnson",
+        "Sandro Tacchella"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T19:38:04+00:00"
+    },
+    {
+      "title": "Dynamical Stability and Habitability in the GJ 3293 System",
+      "url": "https://arxiv.org/abs/2612.23232v1",
+      "pdf": "https://arxiv.org/pdf/2612.23232v1",
+      "summary": "Orbital stability is an important factor in determining planetary habitability, as it plays a major role in terrestrial planet climate evolution and their overall survival within the system. GJ 3293 is a nearby M-dwarf hosting four known companions. Radial velocity measurements provide minimum planetary mass estimates, where the true mass is a function of the orbital inclination. In this work, we perform a stability analysis of the system, identifying stable inclinations, viable masses, and regi…",
+      "authors": [
+        "Skylar D'Angiolillo",
+        "Stephen R. Kane"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14T19:36:12+00:00"
+    },
+    {
+      "title": "JADES: How Star Formation Histories Trend with Large-Scale Environment Across 0.1 < z < 14",
+      "url": "https://arxiv.org/abs/2612.23227v1",
+      "pdf": "https://arxiv.org/pdf/2612.23227v1",
+      "summary": "Observations from JWST have revealed that high redshift galaxies go through bursts and quiescent periods in their star formation histories (SFHs). It is well-known that observed properties of galaxies are correlated with their environment, with star formation (and possibly bursty star formation) being among them. In this work, we use a simulation-based inference (SBI) approach for SED fitting to infer the SED parameters for ~105,000 galaxies within the GOODS-S field with photometric redshifts $0…",
+      "authors": [
+        "Tristen Shields",
+        "Yongda Zhu",
+        "Marcia Rieke",
+        "Andrew J. Bunker",
+        "Qiao Duan",
+        "Kevin Hainline",
+        "Yurina Nakazato",
+        "Christopher N. A. Willmer"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T19:30:36+00:00"
+    },
+    {
+      "title": "Late-time JWST Observations of the Shock Breakout Event EP260321a/SN 2026gzf: Detection of He~I Emission and a Low-Metallicity Star Forming Region",
+      "url": "https://arxiv.org/abs/2612.23225v1",
+      "pdf": "https://arxiv.org/pdf/2612.23225v1",
+      "summary": "We present optical (Lick and SOAR) and JWST/NIRSpec+MIRI spectroscopic observations of EP260321a/SN 2026gzf, a broad-lined Type Ic supernova (SN Ic-BL) associated with X-ray SN shock breakout (SBO) emission, at a phase of 58 d post-explosion. The MIRI observations are dominated by emission from a coincident star-forming region that shows continuum and emission lines similar to 30 Doradus. The star-forming region associated with SN~2026gzf, however, does not show PAH emission, which suggests a lo…",
+      "authors": [
+        "Huei Sears",
+        "Manisha Shrestha",
+        "Lindsey A. Kwok",
+        "Ryan Chornock",
+        "Or Graur",
+        "Saarah Hall",
+        "Saurabh W. Jha",
+        "Natalie LeBaron"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14T19:25:58+00:00"
+    },
+    {
+      "title": "JWST Filter Selection for YSO Identification",
+      "url": "https://arxiv.org/abs/2612.23224v1",
+      "pdf": "https://arxiv.org/pdf/2612.23224v1",
+      "summary": "The breadth and depth of JWST's capabilities allow for a wide selection of science questions to be answered. The myriad filters aboard allow users to specify the exact wavelengths pertinent to their case, and yet the question remains of how to maximize the usefulness of these data to the community as a whole. We use the Python package SHAP to explore a large dataset of YSOs, galaxies, and field stars (brown dwarfs, main sequence through asymptotic giant branch stars), to identify the eight most…",
+      "authors": [
+        "Breanna Crompvoets",
+        "Helen Kirk"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14T19:25:22+00:00"
+    },
+    {
+      "title": "A Mass-Gap Black Hole Candidate in a 63-Day Binary Identified with Gaia DR4",
+      "url": "https://arxiv.org/abs/2612.23196v1",
+      "pdf": "https://arxiv.org/pdf/2612.23196v1",
+      "summary": "We identify Gaia DR4 5880159842877908352 as a candidate mass-gap black hole binary in an independent search of Gaia Data Release 4 epoch astrometry. The astrometric orbit recovers the 63.3-day spectroscopic period. The optical light curves show two maxima per orbit near the radial velocity extrema, as expected for ellipsoidal variability. The joint astrometric and radial velocity mass function is $2.97$ [2.57, 3.40] $M_\\odot$. Modeling the light curves and fluxes with a tidally distorted giant a…",
+      "authors": [
+        "Zhuofu",
+        "Li"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-14T19:10:58+00:00"
+    },
+    {
+      "title": "Updated estimate of the Milky Way virial mass from dwarf galaxy satellite kinematics",
+      "url": "https://arxiv.org/abs/2612.23194v1",
+      "pdf": "https://arxiv.org/pdf/2612.23194v1",
+      "summary": "We recompute the virial mass estimate of the Milky Way using the kinematics of its satellite galaxies, using the virial mass estimator proposed in Kravtsov & Winney (2024) recalibrated to match the radial distance distribution of observed satellite samples and to better account for the dynamical effect of the Large Magellanic Cloud (LMC). We also use updated Galactocentric positions and 3D velocities of the MW satellites using homogeneous systemic line-of-sight velocities and proper motions (PMs…",
+      "authors": [
+        "Andrey Kravtsov"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T19:10:12+00:00"
+    },
+    {
+      "title": "Impact of Parasitic Modes in Two-Dimensional Magnetorotational Instability at High Reynolds Numbers",
+      "url": "https://arxiv.org/abs/2612.23191v1",
+      "pdf": "https://arxiv.org/pdf/2612.23191v1",
+      "summary": "The magnetorotational instability (MRI) generates channel flows whose disruption can produce thin current sheets, plasmoids, and vortices. We examine how these structures affect angular momentum transport using two-dimensional, zero-net-flux shearing-box MHD simulations with explicit resistivity and viscosity. At high magnetic Reynolds number, current sheets fragment into plasmoid chains and the magnetic spectrum develops a transient range near $k^{-2.2}$ before softening at later times. Increas…",
+      "authors": [
+        "Liang Wang",
+        "Chuanfei Dong",
+        "James M. Stone",
+        "Muni Zhou"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.SR",
+        "physics.plasm-ph"
+      ],
+      "published": "2026-12-14T19:08:32+00:00"
+    },
+    {
+      "title": "GWTC-6.0: Population Properties of Merging Compact Binaries",
+      "url": "https://arxiv.org/abs/2612.23189v1",
+      "pdf": "https://arxiv.org/pdf/2612.23189v1",
+      "summary": "We present the population properties of merging compact binaries inferred using 303 mergers with false alarm rate less than $0.25\\,{\\rm yr}^{-1}$ from the cumulative Gravitational-Wave Transient Catalog 6.0. The increased catalog size provides tighter statistical constraints on the global population properties of compact binary coalescences (CBCs), finding robust one-dimensional features and correlations between parameters. The primary mass distribution continues to exhibit features at $m_1\\sim…",
+      "authors": [
+        "The LIGO Scientific Collaboration",
+        "the Virgo Collaboration",
+        "the KAGRA Collaboration"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "published": "2026-12-14T19:07:25+00:00"
+    },
+    {
+      "title": "Accretion in massive young stars - I. X-Shooter diagnostics challenge magnetospheric accretion",
+      "url": "https://arxiv.org/abs/2612.23176v1",
+      "pdf": "https://arxiv.org/pdf/2612.23176v1",
+      "summary": "(Abridged) The mechanism by which massive young stellar objects (MYSOs) accrete material from their circumstellar disks is unknown; hence, their mass accretion rates are highly uncertain. In this first paper of a series, we test whether disk-to-star accretion in MYSOs is governed by the same magnetospheric accretion (MA) mechanism that operates in lower-mass sources. We analyzed near-UV, optical, and near-IR VLT/X-Shooter spectra of 26 MYSOs (8-44 $M_\\odot$, $<1$ Myr). We measured widths, fluxes…",
+      "authors": [
+        "L. Fullana-García",
+        "I. Mendigutía",
+        "B. Montesinos",
+        "M. Vioque",
+        "R. D. Oudmaijer",
+        "G. Meeus",
+        "E. Koumpia",
+        "W. J. de Wit"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14T19:02:10+00:00"
+    },
+    {
+      "title": "Echoes from the past: The Chemo-dynamics of a core-shell remnant galaxy, NGC 2865",
+      "url": "https://arxiv.org/abs/2612.23171v1",
+      "pdf": "https://arxiv.org/pdf/2612.23171v1",
+      "summary": "Understanding the assembly history of present-day galaxies remains a key challenge in galaxy formation. We combine wide-field VLT/MUSE integral-field spectroscopy out to $4.8 R_{\\mathrm{e}}$ ($\\sim 10$ kpc) with HST/ACS imaging, full-spectrum stellar population fitting, and Bayesian Jeans Anisotropic Modelling (JAM) to trace the evolutionary path of NGC 2865, which hosts a co-rotating central kinematic component (CKC) and outer stellar shells. We uncover three distinct chemo-dynamical regimes in…",
+      "authors": [
+        "Adebusola B. Alabi",
+        "S. Ilani Loubser"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T19:01:08+00:00"
+    },
+    {
+      "title": "Little Red Dots and Other Overmassive Black Holes from Primordial Black Hole Seeds: A Two-Stage Model for Structure Formation",
+      "url": "https://arxiv.org/abs/2612.23169v1",
+      "pdf": "https://arxiv.org/pdf/2612.23169v1",
+      "summary": "JWST has revealed a population of compact, red sources at $z \\sim 4$-$10$, the Little Red Dots (LRDs), many hosting broad-line active galactic nuclei with black holes overmassive relative to their stellar hosts. Other JWST broad-line AGN, including Little Blue Dots and GN-z11, host similarly overmassive black holes, while compact stellar systems of comparable baryonic mass show little evidence of an overmassive central black hole. We propose that this dichotomy arises from two-stage structure fo…",
+      "authors": [
+        "Martin G. Haehnelt"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "published": "2026-12-14T19:00:54+00:00"
+    },
+    {
+      "title": "The Milky Way as a \"Phantom Galaxy\": A Bubble-Dominated Disk Sculpted by Stellar Feedback and the Origin of the Radcliffe Wave",
+      "url": "https://arxiv.org/abs/2612.23162v1",
+      "pdf": "https://arxiv.org/pdf/2612.23162v1",
+      "summary": "The large-scale spatial distributions and kinematic properties of stars in spiral galaxies are successfully explained by theories of density waves and gravitational instabilities that operate within the underlying galactic gravitational potential. However, the extent to which stellar feedback -- defined as the injection of energy and momentum by massive stars -- regulates the structure and kinematics of the interstellar medium on kiloparsec scales remains a fundamental open problem. Here, we rev…",
+      "authors": [
+        "Tao Wang",
+        "Haibo Yuan",
+        "Bingqiu Chen",
+        "Bowen Huang",
+        "Jifeng Liu",
+        "Chao-Wei Tsai",
+        "Shuaicong Wang",
+        "Ruoyi Zhang"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14T19:00:17+00:00"
+    },
+    {
+      "title": "Probing the cool circumgalactic medium of untargeted star-forming galaxies with Mg II absorption across deep MUSE archival fields",
+      "url": "https://arxiv.org/abs/2612.23160v1",
+      "pdf": "https://arxiv.org/pdf/2612.23160v1",
+      "summary": "Circumgalactic medium (CGM) absorption surveys largely rely on point-like quasars or preselected galaxies biased toward massive ($M_\\star \\gtrsim 10^{10} M_\\odot$) or strongly star-forming galaxies. Using spatially extended background galaxies across nine deep (10-142 h) ESO VLT/MUSE archival fields, we probe the cool ($T \\sim 10^4$ K) Mg II $λλ2796,2803$ CGM around untargeted star-forming galaxies across z = 0.70-2.34 (median 1.10) down to the dwarf regime ($\\log_{10}[M_\\star/M_\\odot]$ = 5.89-1…",
+      "authors": [
+        "Guozhen Ma",
+        "Fuyan Bian",
+        "Lise Christensen",
+        "Edmund Christian Herenz"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T19:00:13+00:00"
+    },
+    {
+      "title": "Mimicking a black hole too well destabilizes a gravastar",
+      "url": "https://arxiv.org/abs/2612.23158v1",
+      "pdf": "https://arxiv.org/pdf/2612.23158v1",
+      "summary": "The thin-shell gravastar is a widely used model of a horizonless black-hole mimicker. We revisit its polar perturbations and show that it is linearly unstable unless the stiffness parameter of the shell lies in a window that depends on the compactness of the star. When the shell is decoupled from the gravitational radiation, akin to the Cowling approximation, the shell oscillation frequency and the stability window can be written in closed form, and the full problem has a similar structure. Near…",
+      "authors": [
+        "Caio F. B. Macedo",
+        "Paolo Pani"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE",
+        "hep-th"
+      ],
+      "published": "2026-12-14T19:00:11+00:00"
+    },
+    {
+      "title": "Why neutrino intensity interferometry does not work",
+      "url": "https://arxiv.org/abs/2612.23154v1",
+      "pdf": "https://arxiv.org/pdf/2612.23154v1",
+      "summary": "Intensity interferometry infers the size of a source from pairs of emitted particles detected close to each other. It is used with photons, to measure stellar radii, and in particle collisions, to measure the sizes of interaction regions. With neutrinos, it has been proposed as a way to measure proto-neutron stars in supernovae, to locate anomalies in nuclear reactors, and to test whether neutrinos are Majorana fermions. We show that neutrino intensity interferometry is not viable with any known…",
+      "authors": [
+        "Mauricio Bustamante"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.HE",
+        "astro-ph.SR",
+        "hep-ex",
+        "hep-ph"
+      ],
+      "published": "2026-12-14T19:00:07+00:00"
+    },
+    {
+      "title": "Evolution of galactic halos with collisionless and self-interacting dark matter",
+      "url": "https://arxiv.org/abs/2612.23149v1",
+      "pdf": "https://arxiv.org/pdf/2612.23149v1",
+      "summary": "Dark matter self-interactions can produce both the shallow cores and the steep cusps inferred in galactic halos, but how much of the dark matter must participate? Gravothermal collapse of a subdominant component has been proposed both to explain the high central densities inferred from gravitational lensing by cluster galaxies and to seed supermassive black holes in the early Universe. We use spherical $N$-body simulations to follow the coupled evolution of self-interacting dark matter (SIDM) an…",
+      "authors": [
+        "Rotem Barnea",
+        "Oren Slone",
+        "Kris Sigurdson",
+        "Marc Kamionkowski",
+        "Robert R. Caldwell"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "hep-ph"
+      ],
+      "published": "2026-12-14T19:00:06+00:00"
+    },
+    {
+      "title": "pop-cosmos: Bayesian spectral energy distribution modeling for all KiDS weak-lensing sources",
+      "url": "https://arxiv.org/abs/2612.23151v1",
+      "pdf": "https://arxiv.org/pdf/2612.23151v1",
+      "summary": "We present Bayesian spectral energy distribution (SED) fits, with joint posteriors over redshift and stellar population synthesis (SPS) parameters, for the full weak lensing source catalogs from the Kilo Degree Survey (KiDS) -- 21,205,873 sources from KiDS-1000, and 40,894,394 sources from the final KiDS-Legacy sample. To our knowledge, this represents the largest analysis of its kind: $\\sim\\!15\\times$ our previous KiDS-1000 analysis and $\\sim\\!260\\times$ the closest prior work. We use a 16-para…",
+      "authors": [
+        "Stephen Thorp",
+        "Anik Halder",
+        "Hiranya V. Peiris",
+        "Gurjeet Jagwani",
+        "Boris Leistedt",
+        "Daniel J. Mortlock",
+        "Sinan Deger",
+        "Madalina N. Tudorache"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-14T19:00:06+00:00"
+    },
+    {
+      "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+      "url": "https://arxiv.org/abs/2612.23150v1",
+      "pdf": "https://arxiv.org/pdf/2612.23150v1",
+      "summary": "Localized kinks in protoplanetary disk gas kinematics offer a promising indirect route to discovering newborn planets, yet independent confirmation of these candidates remains elusive. We present the latest targeted direct-imaging test of the kink-planet paradigm using JWST/NIRCam observations of HD 97048, a benchmark system wherein a $2$-$3$$\\,M_{\\rm Jup}$ planet has been predicted at a projected separation of $0.45^{\\prime\\prime}$. We perform coronagraphic imaging with the F200W and F444W filt…",
+      "authors": [
+        "Camryn Mullin",
+        "Ruobing Dong",
+        "Jarron Leisenring",
+        "Doug Johnstone",
+        "Gabriele Cugno",
+        "Kellen Lawson",
+        "Yu-Chia Lin",
+        "Miles Lucas"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14T19:00:06+00:00"
+    },
+    {
+      "title": "A Gaia DR4 Mock Stellar Catalogue, and Using it for Constructing Distance and Transverse Velocity Priors",
+      "url": "https://arxiv.org/abs/2612.23146v1",
+      "pdf": "https://arxiv.org/pdf/2612.23146v1",
+      "summary": "We present a new realistic Gaia DR4 mock stellar catalogue, which we make publicly available at GAVO (https://dc.g-vo.org/GaiaDR4mock). The catalogue is generated using the galaxia code together with the Besançon Galactic model and the PARSEC stellar evolutionary tracks. This mock contains $\\sim 1.8$ billion stars, consistent with the source count in the real Gaia DR4 gaia-source catalogue, and each star possesses simulated Gaia-observed parameters including full 6D phase-space information, phot…",
+      "authors": [
+        "Khyati Malhan",
+        "Coryn A. L. Bailer-Jones"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T19:00:05+00:00"
+    },
+    {
+      "title": "Constraining the planet formation environment through planet population synthesis I. Comparing different evolutionary models of viscous disc evolution",
+      "url": "https://arxiv.org/abs/2612.23139v1",
+      "pdf": "https://arxiv.org/pdf/2612.23139v1",
+      "summary": "Planet population synthesis models aim to reproduce the observed population of planets, but are challenged in capturing its full diversity. We investigate the impact of the adopted evolutionary disc models on the planet populations they produce. We adopted two viscosity-driven disc models characterised by (i) a steady accreting flow, where the disc accretion flow is constant in radius but changes with time and where gas and dust drift at the same rate, and (ii) a non-steady accretion flow that a…",
+      "authors": [
+        "Sebastiano Ledda",
+        "Diego Turrini",
+        "Eugenio Schisano",
+        "Danai Polychroni",
+        "Sergio Molinari",
+        "Elenia Pacetti",
+        "Ralf S. Klessen",
+        "Leonardo Testi"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14T19:00:03+00:00"
+    },
+    {
+      "title": "CampFIRE: massive, bound star clusters dominate star formation in simulated high-redshift galaxies",
+      "url": "https://arxiv.org/abs/2612.23133v1",
+      "pdf": "https://arxiv.org/pdf/2612.23133v1",
+      "summary": "Theoretical expectations and recent observational results point to an increasing contribution of massive, bound clusters to star formation as gas surface densities increase, a condition expected to be common in galaxies at cosmic dawn. We analyze $1488$ bound star clusters with masses of $M_{\\rm cl} \\gtrsim 4 \\times 10^4\\,M_\\odot$ (corresponding to $\\ge 50$ particles) identified at $9 \\lesssim z \\lesssim 20$ in CampFIRE-800, a cosmological simulation of galaxy formation implementing FIRE-3 physi…",
+      "authors": [
+        "Connor A. Painter",
+        "Jenna Samuel",
+        "Michael Boylan-Kolchin",
+        "Marta Reina-Campos",
+        "Robert Feldmann",
+        "Jorge Moreno",
+        "Xuejian Shen",
+        "James S. Bullock"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-14T19:00:02+00:00"
+    },
+    {
+      "title": "The Geometric Structure and Physical Parameters of Two DIB Carrier Molecules: A New Method using Rotational Temperature Variation",
+      "url": "https://arxiv.org/abs/2612.23132v1",
+      "pdf": "https://arxiv.org/pdf/2612.23132v1",
+      "summary": "While diffuse interstellar bands (DIBs) have been attributed to ro-vibronic transitions in molecules in the interstellar medium (ISM), the molecules giving rise to these transitions have been identified for only a few DIBs. However, DIBs are a powerful chemical handle that unveil large volumes of the Milky Way through modern, multi-object spectroscopic surveys. In this work, we leverage new measurements from large-scale spectroscopic surveys that reveal both the DIB profile and its derivative wi…",
+      "authors": [
+        "Christian Kragh Jespersen",
+        "Andrew K. Saydjari"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-14T19:00:01+00:00"
+    },
+    {
+      "title": "Nuclear star clusters in the first billion years with VESTRAL",
+      "url": "https://arxiv.org/abs/2612.23120v1",
+      "pdf": "https://arxiv.org/pdf/2612.23120v1",
+      "summary": "Nuclear star clusters (NSCs) are among the densest stellar systems in the Universe, yet when and how they first form is unknown. We show that NSCs emerge naturally within the first billion years in VESTRAL, cosmological zoom-in simulations at $z \\geq 5.5$ with a multiphase interstellar medium, individual stars and sub-parsec resolution. Without being seeded, NSCs appear as compact central components a few parsecs across already by $z \\approx 15$. At $z = 5.5$, about half of the galaxies with $\\g…",
+      "authors": [
+        "Annalisa Pillepich",
+        "Dylan Nelson",
+        "Matthew C. Smith",
+        "Ravishankar Anirudh",
+        "Simon C. O. Glover",
+        "Ralf S. Klessen"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "published": "2026-12-14T19:00:01+00:00"
+    },
+    {
+      "title": "Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins",
+      "url": "https://arxiv.org/abs/2612.23124v1",
+      "pdf": "https://arxiv.org/pdf/2612.23124v1",
+      "summary": "We present a systematic study of the rest-frame near- and mid-infrared (MIR) emission of individual Little Red Dots (LRDs), assembling all publicly available JWST/MIRI imaging covering 87 spectroscopically confirmed LRDs from A. de Graaff et al. 2026 across seven extragalactic fields. The median spectral energy distribution (SED) in $νFν$ declines slightly from rest-frame 1 $μ$m to 1.5 $μ$m and remains approximately flat to $\\sim4$ $μ$m, but substantial variations are observed across the sample.…",
+      "authors": [
+        "Zhiyuan Ji",
+        "Mauro Giavalisco",
+        "Fabrizio Gentile",
+        "George H. Rieke",
+        "Christina C. Williams",
+        "Stacey Alberts",
+        "Yang Sun",
+        "Emanuele Daddi"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14T19:00:01+00:00"
+    },
+    {
+      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+      "url": "https://arxiv.org/abs/2612.24370v1",
+      "pdf": "https://arxiv.org/pdf/2612.24370v1",
+      "summary": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory cor…",
+      "authors": [
+        "Jingyi Liu",
+        "Ge-Peng Ji",
+        "Yulian Wu",
+        "Chong-Chong He",
+        "Salman Khan",
+        "Fahad Shahbaz Khan",
+        "Rao Muhammad Anwer"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "cs.AI"
+      ],
+      "published": "2026-12-14T18:59:32+00:00"
+    },
+    {
+      "title": "The Geoscience and Observables of Hot Rocky Exoplanets",
+      "url": "https://arxiv.org/abs/2612.23114v1",
+      "pdf": "https://arxiv.org/pdf/2612.23114v1",
+      "summary": "The launch and early success of the James Webb Space Telescope (JWST) have opened the first practical observational window into the atmospheres and surfaces of rocky exoplanets. In the near term, the most accessible targets are warm to hot rocky planets that transit small M-dwarf stars, for which transmission spectra, secondary eclipses, and phase curves can probe the presence or absence of substantial secondary atmospheres. Early JWST observations have produced strong evidence for airless or th…",
+      "authors": [
+        "Jacob Lustig-Yaeger",
+        "Claire Marie Guimond",
+        "Hannah Diamond-Lowe",
+        "Avi M. Mandell",
+        "Paul K. Byrne",
+        "Diogo L. Lourenço",
+        "Svetlana Berdyugina",
+        "Tilman Spohn"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14T18:51:14+00:00"
+    },
     {
       "title": "Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample",
       "url": "https://arxiv.org/abs/2612.22891v1",
@@ -303,6 +2262,20 @@
       "published": "2026-12-14T16:17:13+00:00"
     },
     {
+      "title": "Recent Brightening of the Night Sky in Southern Arizona: Zenith Trends from Five Dark Sky Network Stations",
+      "url": "https://arxiv.org/abs/2612.23109v1",
+      "pdf": "https://arxiv.org/pdf/2612.23109v1",
+      "summary": "We measure trends in zenith night-sky brightness (NSB) at Dark Sky Network stations in southern Arizona, 6 to 234 km from Tucson, and compare them with satellite trends in upward radiance from the Tucson and Phoenix metropolitan areas. Weekly median clear-sky NSB is modeled as the sum of a Milky Way term, annual and semi-annual harmonics, a solar-cycle term proportional to F10.7, and a linear trend attributed to artificial light, with uncertainties from a block bootstrap. Over 2022-2026, the two…",
+      "authors": [
+        "Emilio E. Falco"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14T16:13:38+00:00"
+    },
+    {
       "title": "Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays",
       "url": "https://arxiv.org/abs/2612.22566v1",
       "pdf": "https://arxiv.org/pdf/2612.22566v1",
@@ -387,6 +2360,22 @@
         "astro-ph.GA"
       ],
       "published": "2026-12-14T15:40:47+00:00"
+    },
+    {
+      "title": "Baryon superfluidity in hyperon-mixed kaon-condensed matter",
+      "url": "https://arxiv.org/abs/2612.22456v1",
+      "pdf": "https://arxiv.org/pdf/2612.22456v1",
+      "summary": "We investigate $^1S_0$ baryon superfluidity in hyperon-mixed $s$-wave kaon-condensed ($Y$+$K$) matter with a relativistic mean-field meson-exchange interaction self-consistently. Once kaon condensation appears, the proton fraction generally increases, and thereby proton superfluidity may be enhanced, as previously reported under pure nucleonic matter. We show that this $Y_p$-enhancement mechanism is not seen in $Y$+$K$ matter, because the proton gap vanishes below the onset of kaon condensation.…",
+      "authors": [
+        "Akira Dohi",
+        "Takumi Muto",
+        "Yuuki Sugiyama"
+      ],
+      "categories": [
+        "nucl-th",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-14T15:16:19+00:00"
     },
     {
       "title": "Identification of 1 white dwarf -- black hole and 27 white dwarf -- neutron star binary candidates in Gaia DR4",
@@ -502,6 +2491,24 @@
         "astro-ph.HE"
       ],
       "published": "2026-12-14T13:28:30+00:00"
+    },
+    {
+      "title": "bib: a browser interface to BPASS simple stellar populations",
+      "url": "https://arxiv.org/abs/2612.23099v1",
+      "pdf": "https://arxiv.org/pdf/2612.23099v1",
+      "summary": "We present bib, a web page and API for investigating simple stellar populations (SSPs) built from the Binary Population And Spectral Synthesis (BPASS) suite of stellar models. bib offers code-free investigation of the SSPs for quick-look research and pedagogical use. Post-processing of the spectral energy distributions (SEDs) and synthetic photometry can expedite observation feasibility checking and help demonstrate these astrophysical processes. All BPASS products available for each SSP (e.g. i…",
+      "authors": [
+        "J. D. Lyman",
+        "E. R. Stanway",
+        "C. M. Byrne",
+        "J. J. Eldridge"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14T13:18:38+00:00"
     },
     {
       "title": "Testing the Limits of a Magnetic Dipole: Cross-Wavelength Predictions for a Rapidly Rotating Massive White Dwarf",
@@ -950,6 +2957,23 @@
       "published": "2026-12-14T05:49:00+00:00"
     },
     {
+      "title": "A Machine Learning Approach to Meteorite Spectral Classification",
+      "url": "https://arxiv.org/abs/2612.24580v1",
+      "pdf": "https://arxiv.org/pdf/2612.24580v1",
+      "summary": "Linking asteroid reflectance spectra to mineralogically characterized meteorite analogs offers a path toward an asteroid classification grounded in composition rather than spectral similarity alone. Previous machine-learning work demonstrated the feasibility of this approach using eight broad meteorite groups. Here, we investigate whether newer methods can resolve finer distinctions among spectrally similar meteorite groups, thereby providing a foundation for more mineralogically specific classi…",
+      "authors": [
+        "Tanish Parida",
+        "Sulagna Saha",
+        "Thomas H. Burbine",
+        "M. Darby Dyar"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "cs.LG"
+      ],
+      "published": "2026-12-14T05:46:23+00:00"
+    },
+    {
       "title": "On-orbit commissioning of the SpIRIT-HERMES GRB monitoring campaign: data and lessons learned",
       "url": "https://arxiv.org/abs/2612.21507v1",
       "pdf": "https://arxiv.org/pdf/2612.21507v1",
@@ -1150,6 +3174,21 @@
       "published": "2026-12-13T19:59:44+00:00"
     },
     {
+      "title": "Gaia-BHOI-059: A Hot Young Star Orbiting a Probable 8.5-Solar-Mass Black Hole",
+      "url": "https://arxiv.org/abs/2612.21116v2",
+      "pdf": "https://arxiv.org/pdf/2612.21116v2",
+      "summary": "Gaia DR4 astrometry shows that the young B6 V star Gaia-BHOI-059 (1857 pc) orbits an unseen companion, most likely a black hole, every 141.57 d ($e=0.36$). For our host mass $M_1=4.6^{+0.2}_{-0.4} M_\\odot$, the companion has $M_2=8.5^{+0.7}_{-0.6} {\\rm (stat)}^{+1.8}_{-0.5} {\\rm (sys)} M_\\odot$ ($>6.8 M_\\odot$ at $3σ$), with no inclination needed. With no isochrone, the mass function and the measured gravity require $>4.0 M_\\odot$, excluding a neutron star (the any-host floor, $>2.56 M_\\odot$ at…",
+      "authors": [
+        "Varun Mathur"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.HE"
+      ],
+      "published": "2026-12-13T19:59:44+00:00"
+    },
+    {
       "title": "Radio activity of brightest cluster galaxies declines with offset from the X-ray centre",
       "url": "https://arxiv.org/abs/2612.21099v1",
       "pdf": "https://arxiv.org/pdf/2612.21099v1",
@@ -1182,6 +3221,28 @@
       "title": "Probing very-light axion-like particles using the X-ray transparency of galaxy clusters with $NewAthena$/X-IFU",
       "url": "https://arxiv.org/abs/2612.21071v1",
       "pdf": "https://arxiv.org/pdf/2612.21071v1",
+      "summary": "Axion-like particles (ALPs) are hypothetical pseudoscalar particles with potentially important implications for fundamental physics and dark matter (DM). Photon-ALP interactions can induce spectral modulations as X-rays propagate through the magnetized intracluster medium (ICM). The absence of such distortions in deep $Chandra$/Grating observations of bright cluster-hosted active galactic nuclei (AGN) has set the current tightest constraints on the photon-ALP coupling $g_\\mathrm{aγ}$ for very-li…",
+      "authors": [
+        "Júlia M. Sisk-Reynés",
+        "Henry Hiscocks",
+        "Paola Domínguez-Fernández",
+        "John ZuHone",
+        "Thong T. Q. Nguyen",
+        "Ralf M. Konietzka",
+        "Christopher S. Reynolds",
+        "Toby Wallage"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "published": "2026-12-13T19:00:02+00:00"
+    },
+    {
+      "title": "Probing very-light axion-like particles using the X-ray transparency of galaxy clusters with $NewAthena$/X-IFU",
+      "url": "https://arxiv.org/abs/2612.21071v2",
+      "pdf": "https://arxiv.org/pdf/2612.21071v2",
       "summary": "Axion-like particles (ALPs) are hypothetical pseudoscalar particles with potentially important implications for fundamental physics and dark matter (DM). Photon-ALP interactions can induce spectral modulations as X-rays propagate through the magnetized intracluster medium (ICM). The absence of such distortions in deep $Chandra$/Grating observations of bright cluster-hosted active galactic nuclei (AGN) has set the current tightest constraints on the photon-ALP coupling $g_\\mathrm{aγ}$ for very-li…",
       "authors": [
         "Júlia M. Sisk-Reynés",
@@ -1296,6 +3357,22 @@
         "astro-ph.IM"
       ],
       "published": "2026-12-13T16:38:44+00:00"
+    },
+    {
+      "title": "Independent Verification of Public 4MOST Data and of the 4MOST Level 1 Products",
+      "url": "https://arxiv.org/abs/2612.23084v1",
+      "pdf": "https://arxiv.org/pdf/2612.23084v1",
+      "summary": "The raw frames of the 4MOST surveys are public in the ESO archive from the night they are taken. We present specforge_4MOST, an open-source pipeline that reduces them to calibrated (Level 1) spectra with public inputs only. We use it to check the first nights and, after the first data release (DR0), to test the consortium spectra. On the first four public nights, the high-resolution velocity zero point against Gaia DR4 is $-0.083\\pm0.008$ km/s (statistical). The relative flux of bright stars agr…",
+      "authors": [
+        "Yuan-Sen Ting",
+        "Serat M. Saad"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-13T16:35:17+00:00"
     },
     {
       "title": "The Imprint of Star Formation Seen on Parsec-scale Molecular Gas Profiles in NGC 253",
@@ -2550,7 +4627,8 @@
       ],
       "categories": [
         "hep-ph",
-        "astro-ph.HE"
+        "astro-ph.HE",
+        "hep-th"
       ],
       "published": "2026-12-11T18:37:16+00:00"
     },
@@ -3153,6 +5231,24 @@
       "published": "2026-12-11T12:09:19+00:00"
     },
     {
+      "title": "SNR 0548-70.4: Mixture-Model Assessment of the Explosion Center and Implications for the Progenitor System",
+      "url": "https://arxiv.org/abs/2612.22940v2",
+      "pdf": "https://arxiv.org/pdf/2612.22940v2",
+      "summary": "We develop a mixture-model framework to assess the explosion center of a supernova remnant (SNR) and quantify its positional uncertainty. Within this framework, Gaussian mixture model fitting performs an unsupervised machine-learning-based decomposition of the observed H$α$ brightness distributions into multiple Gaussian components. From the fitted components, we identify the Balmer-dominated shock fronts that define the outer shell. We apply this approach to SNR\\,0548--70.4 and derive a revised…",
+      "authors": [
+        "Chuan-Jui Li",
+        "Wing-Ying Eaudrie Wan",
+        "Yu-Kai Lin",
+        "Kuo-Chuan Pan"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-11T12:09:19+00:00"
+    },
+    {
       "title": "A Modern Approach to Studying Solar Plasmas: Integrating CMOS Detectors with Bragg Crystal Spectrometers",
       "url": "https://arxiv.org/abs/2612.18384v1",
       "pdf": "https://arxiv.org/pdf/2612.18384v1",
@@ -3660,6 +5756,26 @@
       "title": "A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab",
       "url": "https://arxiv.org/abs/2612.17747v1",
       "pdf": "https://arxiv.org/pdf/2612.17747v1",
+      "summary": "The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are short-lived, with mass-loss rates that are predicted to destroy them within a few million years, making them rare relative to intact planets. Only four disintegrating planets have been discovered thus far and their origin is still largely shrouded i…",
+      "authors": [
+        "Steven Giacalone",
+        "Andrew W. Howard",
+        "Morgan Saidel",
+        "Heather A. Knutson",
+        "Lauren A. Sgro",
+        "Erik A. Meier Valdés",
+        "Gregory J. Gilbert",
+        "Luke B. Handley"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-10T22:45:26+00:00"
+    },
+    {
+      "title": "A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab",
+      "url": "https://arxiv.org/abs/2612.17747v2",
+      "pdf": "https://arxiv.org/pdf/2612.17747v2",
       "summary": "The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are short-lived, with mass-loss rates that are predicted to destroy them within a few million years, making them rare relative to intact planets. Only four disintegrating planets have been discovered thus far and their origin is still largely shrouded i…",
       "authors": [
         "Steven Giacalone",
