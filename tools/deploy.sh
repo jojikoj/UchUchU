@@ -73,8 +73,22 @@ push_repo() {
     git push -q -f "https://${REPO}" HEAD:gh-pages   # フォールバック
   fi
 }
-# 一時的な認証・ネットワーク不調に備えて2回まで試す
-if push_repo || { sleep 5; push_repo; }; then
+# 一時的な認証・ネットワーク不調に備えて、間隔を広げながら再試行する。
+# 2026-12-16 18:47〜18:51、Wi-Fi が約4分切れた。5秒後の再試行1回では
+# 切断中に使い切り、ビルド済みなのに公開できず日次が失敗した。
+# 待ち時間の合計は395秒。数分の回線断はここで吸収する。
+PUSHED=0
+for wait_sec in 0 5 30 60 120 180; do
+  if [ "$wait_sec" -gt 0 ]; then
+    echo "⚠️ push に失敗。${wait_sec}秒後に再試行します" >&2
+    sleep "$wait_sec"
+  fi
+  if push_repo; then
+    PUSHED=1
+    break
+  fi
+done
+if [ "$PUSHED" = "1" ]; then
   echo "✅ gh-pages へ push しました"
 else
   echo "❌ push に失敗（次回の実行で再度 push されます）"
