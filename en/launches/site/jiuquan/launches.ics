@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UchUchU//Launch Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UchUchU Jiuquan Satellite Launch Center launches
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ee7f3050-0123-4b3b-a7c7-514a9745f8fb@uchuchu.tech
+DTSTAMP:20261217T214425Z
+DTSTART:20261221T183500Z
+DTEND:20261221T193500Z
+SUMMARY:Kuaizhou 11 | Unknown Payload
+LOCATION:Jiuquan Satellite Launch Center\, People's Republic of China
+DESCRIPTION:ExPace / Kuaizhou 11 / Unknown Payload / Go for Launch
+URL:https://uchuchu.tech/en/launches/site/jiuquan/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:517a5db1-26e7-499c-9b1b-67a81d88e7bd@uchuchu.tech
+DTSTAMP:20261217T214425Z
+DTSTART:20261226T100000Z
+DTEND:20261226T110000Z
+SUMMARY:Long March 4B | Unknown Payload
+LOCATION:Jiuquan Satellite Launch Center\, People's Republic of China
+DESCRIPTION:China Aerospace Science and Technology Corporation / Long March 4B / Unknown Payload / To Be Confirmed
+URL:https://uchuchu.tech/en/launches/site/jiuquan/
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
