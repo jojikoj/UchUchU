@@ -330,7 +330,8 @@ def main_page_meta(lang: str, launches: list[dict]) -> dict:
         desc = (f"{len(upcoming)} upcoming rocket launches and {len(past)} recent results, times in UTC."
                 + next_phrase(nxt, "en")
                 + next_phrase(jp, "en", label="Next from Japan")
-                + " Browse by launch site, provider or month, and subscribe to the calendar (.ics).")
+                # 長いと分割ページの「/ Page n of m」込みで160字（全角換算）を超える（2026-12-17 点検）
+                + " Calendar (.ics) available.")
     return {"title": title, "h1": h1, "desc": desc}
 
 
